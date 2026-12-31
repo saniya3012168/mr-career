@@ -1,0 +1,802 @@
+[
+  {
+    "skill": "Python",
+    "title": "Mastering Python: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Python",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "JavaScript",
+    "title": "Mastering JavaScript: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=JavaScript",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "TypeScript",
+    "title": "Mastering TypeScript: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=TypeScript",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Java",
+    "title": "Mastering Java: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Java",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "C++",
+    "title": "Mastering C++: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=C++",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "C",
+    "title": "Mastering C: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=C",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Go",
+    "title": "Mastering Go: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Go",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Rust",
+    "title": "Mastering Rust: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Rust",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "SQL",
+    "title": "Mastering SQL: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=SQL",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "R",
+    "title": "Mastering R: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=R",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Kotlin",
+    "title": "Mastering Kotlin: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Kotlin",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Swift",
+    "title": "Mastering Swift: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Swift",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "PHP",
+    "title": "Mastering PHP: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=PHP",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Bash",
+    "title": "Mastering Bash: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Bash",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Scala",
+    "title": "Mastering Scala: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Scala",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "React",
+    "title": "Mastering React: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=React",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Next.js",
+    "title": "Mastering Next.js: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Next.js",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Vue.js",
+    "title": "Mastering Vue.js: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Vue.js",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Angular",
+    "title": "Mastering Angular: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Angular",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "HTML",
+    "title": "Mastering HTML: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=HTML",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "CSS",
+    "title": "Mastering CSS: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=CSS",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Tailwind CSS",
+    "title": "Mastering Tailwind CSS: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Tailwind+CSS",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Redux",
+    "title": "Mastering Redux: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Redux",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Vite",
+    "title": "Mastering Vite: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Vite",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Webpack",
+    "title": "Mastering Webpack: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Webpack",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Three.js",
+    "title": "Mastering Three.js: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Three.js",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Figma",
+    "title": "Mastering Figma: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Figma",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Accessibility",
+    "title": "Mastering Accessibility: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Accessibility",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Responsive Design",
+    "title": "Mastering Responsive Design: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Responsive+Design",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Node.js",
+    "title": "Mastering Node.js: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Node.js",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Express.js",
+    "title": "Mastering Express.js: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Express.js",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Flask",
+    "title": "Mastering Flask: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Flask",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Django",
+    "title": "Mastering Django: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Django",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "FastAPI",
+    "title": "Mastering FastAPI: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=FastAPI",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Spring Boot",
+    "title": "Mastering Spring Boot: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Spring+Boot",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "REST APIs",
+    "title": "Mastering REST APIs: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=REST+APIs",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "GraphQL",
+    "title": "Mastering GraphQL: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=GraphQL",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "gRPC",
+    "title": "Mastering gRPC: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=gRPC",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Microservices",
+    "title": "Mastering Microservices: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Microservices",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "WebSockets",
+    "title": "Mastering WebSockets: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=WebSockets",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Authentication",
+    "title": "Mastering Authentication: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Authentication",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "JWT",
+    "title": "Mastering JWT: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=JWT",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "System Design",
+    "title": "Mastering System Design: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=System+Design",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Message Queues",
+    "title": "Mastering Message Queues: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Message+Queues",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "PostgreSQL",
+    "title": "Mastering PostgreSQL: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=PostgreSQL",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "MySQL",
+    "title": "Mastering MySQL: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=MySQL",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "MongoDB",
+    "title": "Mastering MongoDB: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=MongoDB",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Redis",
+    "title": "Mastering Redis: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Redis",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "SQLite",
+    "title": "Mastering SQLite: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=SQLite",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Supabase",
+    "title": "Mastering Supabase: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Supabase",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Elasticsearch",
+    "title": "Mastering Elasticsearch: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Elasticsearch",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Snowflake",
+    "title": "Mastering Snowflake: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Snowflake",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Database Design",
+    "title": "Mastering Database Design: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Database+Design",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Prisma",
+    "title": "Mastering Prisma: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Prisma",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Machine Learning",
+    "title": "Mastering Machine Learning: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Machine+Learning",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Deep Learning",
+    "title": "Mastering Deep Learning: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Deep+Learning",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "NLP",
+    "title": "Mastering NLP: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=NLP",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "LLMs",
+    "title": "Mastering LLMs: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=LLMs",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Prompt Engineering",
+    "title": "Mastering Prompt Engineering: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Prompt+Engineering",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "RAG",
+    "title": "Mastering RAG: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=RAG",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "scikit-learn",
+    "title": "Mastering scikit-learn: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=scikit-learn",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "TensorFlow",
+    "title": "Mastering TensorFlow: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=TensorFlow",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "PyTorch",
+    "title": "Mastering PyTorch: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=PyTorch",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Pandas",
+    "title": "Mastering Pandas: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Pandas",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "NumPy",
+    "title": "Mastering NumPy: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=NumPy",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Data Visualization",
+    "title": "Mastering Data Visualization: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Data+Visualization",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Power BI",
+    "title": "Mastering Power BI: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Power+BI",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Tableau",
+    "title": "Mastering Tableau: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Tableau",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Excel",
+    "title": "Mastering Excel: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Excel",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Statistics",
+    "title": "Mastering Statistics: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Statistics",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Computer Vision",
+    "title": "Mastering Computer Vision: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Computer+Vision",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "MLOps",
+    "title": "Mastering MLOps: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=MLOps",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Docker",
+    "title": "Mastering Docker: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Docker",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Kubernetes",
+    "title": "Mastering Kubernetes: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Kubernetes",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "AWS",
+    "title": "Mastering AWS: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=AWS",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Azure",
+    "title": "Mastering Azure: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Azure",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "GCP",
+    "title": "Mastering GCP: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=GCP",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "CI/CD",
+    "title": "Mastering CI/CD: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=CI/CD",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Git",
+    "title": "Mastering Git: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Git",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "GitHub Actions",
+    "title": "Mastering GitHub Actions: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=GitHub+Actions",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Linux",
+    "title": "Mastering Linux: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Linux",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Terraform",
+    "title": "Mastering Terraform: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Terraform",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Nginx",
+    "title": "Mastering Nginx: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Nginx",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Monitoring",
+    "title": "Mastering Monitoring: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Monitoring",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "DSA",
+    "title": "Mastering DSA: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=DSA",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "OOP",
+    "title": "Mastering OOP: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=OOP",
+    "duration": "4 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Operating Systems",
+    "title": "Mastering Operating Systems: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Operating+Systems",
+    "duration": "5 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Computer Networks",
+    "title": "Mastering Computer Networks: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Computer+Networks",
+    "duration": "6 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Unit Testing",
+    "title": "Mastering Unit Testing: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Unit+Testing",
+    "duration": "7 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Cybersecurity",
+    "title": "Mastering Cybersecurity: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Cybersecurity",
+    "duration": "8 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "OWASP",
+    "title": "Mastering OWASP: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=OWASP",
+    "duration": "4 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Agile",
+    "title": "Mastering Agile: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Agile",
+    "duration": "5 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Communication",
+    "title": "Mastering Communication: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Communication",
+    "duration": "6 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Problem Solving",
+    "title": "Mastering Problem Solving: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Problem+Solving",
+    "duration": "7 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Leadership",
+    "title": "Mastering Leadership: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Leadership",
+    "duration": "8 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Stakeholder Management",
+    "title": "Mastering Stakeholder Management: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Stakeholder+Management",
+    "duration": "4 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Product Thinking",
+    "title": "Mastering Product Thinking: Practical Guide & Projects",
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/search?query=Product+Thinking",
+    "duration": "5 hrs",
+    "level": "Beginner"
+  },
+  {
+    "skill": "Presentation",
+    "title": "Mastering Presentation: Practical Guide & Projects",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/search/?query=Presentation",
+    "duration": "6 hrs",
+    "level": "Intermediate"
+  },
+  {
+    "skill": "Time Management",
+    "title": "Mastering Time Management: Practical Guide & Projects",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=Time+Management",
+    "duration": "7 hrs",
+    "level": "Advanced"
+  },
+  {
+    "skill": "Collaboration",
+    "title": "Mastering Collaboration: Practical Guide & Projects",
+    "provider": "Official Docs",
+    "url": "https://www.google.com/search?q=Collaboration",
+    "duration": "8 hrs",
+    "level": "Beginner"
+  }
+]

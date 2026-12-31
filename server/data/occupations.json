@@ -1,0 +1,1092 @@
+[
+  {
+    "title": "Full Stack Developer",
+    "description": "Builds responsive web frontends, scalable REST APIs, and production databases.",
+    "avg_salary_lpa": "6 \u2013 18 LPA",
+    "category": "Software Eng",
+    "required_skills": [
+      {
+        "skill": "JavaScript",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "TypeScript",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "React",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Node.js",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Express.js",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.7,
+        "required_level": 2
+      }
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "description": "Designs high-availability services, APIs, caching, and relational data stores.",
+    "avg_salary_lpa": "6 \u2013 20 LPA",
+    "category": "Software Eng",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Flask",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "FastAPI",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "SQL",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Redis",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "System Design",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "description": "Crafts accessible, fast, interactive interfaces with modern web frameworks.",
+    "avg_salary_lpa": "5 \u2013 16 LPA",
+    "category": "Software Eng",
+    "required_skills": [
+      {
+        "skill": "HTML",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "CSS",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "JavaScript",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "TypeScript",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "React",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Next.js",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Tailwind CSS",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Responsive Design",
+        "weight": 0.8,
+        "required_level": 4
+      },
+      {
+        "skill": "Git",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "description": "Transforms business data into actionable insights, dashboards, and SQL reports.",
+    "avg_salary_lpa": "4.5 \u2013 14 LPA",
+    "category": "Data",
+    "required_skills": [
+      {
+        "skill": "SQL",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Python",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Pandas",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Excel",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Power BI",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Tableau",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Statistics",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Data Visualization",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Communication",
+        "weight": 0.8,
+        "required_level": 4
+      }
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "description": "Builds predictive models, runs experiments, and uncovers strategic signals.",
+    "avg_salary_lpa": "8 \u2013 24 LPA",
+    "category": "AI / Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Pandas",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "NumPy",
+        "weight": 0.8,
+        "required_level": 4
+      },
+      {
+        "skill": "Statistics",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Machine Learning",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "scikit-learn",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Data Visualization",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Deep Learning",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "ML Engineer",
+    "description": "Productionizes ML models, builds feature pipelines, and optimizes inference.",
+    "avg_salary_lpa": "10 \u2013 28 LPA",
+    "category": "AI / Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Machine Learning",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Deep Learning",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "PyTorch",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "scikit-learn",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "MLOps",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "AWS",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "FastAPI",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "AI / GenAI Engineer",
+    "description": "Architects LLM applications, RAG pipelines, agent workflows, and evaluations.",
+    "avg_salary_lpa": "12 \u2013 32 LPA",
+    "category": "AI / Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "LLMs",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "RAG",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Prompt Engineering",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "NLP",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "FastAPI",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "AWS",
+        "weight": 0.7,
+        "required_level": 2
+      }
+    ]
+  },
+  {
+    "title": "Cloud / DevOps Engineer",
+    "description": "Automates CI/CD, container orchestration, infrastructure-as-code, and SRE.",
+    "avg_salary_lpa": "7 \u2013 22 LPA",
+    "category": "Cloud",
+    "required_skills": [
+      {
+        "skill": "Linux",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Docker",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Kubernetes",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "AWS",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "CI/CD",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "GitHub Actions",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Terraform",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Bash",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Monitoring",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Software Development Engineer (SDE)",
+    "description": "Solves algorithmic problems and engineers scalable distributed systems.",
+    "avg_salary_lpa": "8 \u2013 26 LPA",
+    "category": "Software Eng",
+    "required_skills": [
+      {
+        "skill": "DSA",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "OOP",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Java",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "C++",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Python",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "System Design",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Operating Systems",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Computer Networks",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Java Backend Engineer",
+    "description": "Builds enterprise microservices using Java, Spring Boot, and SQL/Kafka.",
+    "avg_salary_lpa": "7 \u2013 21 LPA",
+    "category": "Software Eng",
+    "required_skills": [
+      {
+        "skill": "Java",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Spring Boot",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Microservices",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Message Queues",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Unit Testing",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "description": "Protects systems with vulnerability assessments, threat modeling, and SOC ops.",
+    "avg_salary_lpa": "6 \u2013 18 LPA",
+    "category": "Security",
+    "required_skills": [
+      {
+        "skill": "Cybersecurity",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "OWASP",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Computer Networks",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Linux",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Python",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Bash",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Authentication",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "AWS",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Monitoring",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Constructs reliable ETL pipelines, data lakes, and warehouse schemas.",
+    "avg_salary_lpa": "8 \u2013 24 LPA",
+    "category": "Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "SQL",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Snowflake",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "AWS",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Pandas",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Database Design",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Linux",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Product Analyst",
+    "description": "Connects user telemetry, funnels, and experimentation to product growth.",
+    "avg_salary_lpa": "6 \u2013 18 LPA",
+    "category": "Product",
+    "required_skills": [
+      {
+        "skill": "SQL",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Excel",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Python",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Power BI",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Statistics",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Product Thinking",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Data Visualization",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Stakeholder Management",
+        "weight": 0.9,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "QA Automation Engineer",
+    "description": "Builds resilient API, UI, and regression test suites inside CI/CD pipelines.",
+    "avg_salary_lpa": "5 \u2013 15 LPA",
+    "category": "Quality",
+    "required_skills": [
+      {
+        "skill": "Unit Testing",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Python",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "JavaScript",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "CI/CD",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Agile",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Problem Solving",
+        "weight": 0.9,
+        "required_level": 4
+      }
+    ]
+  },
+  {
+    "title": "Mobile App Developer",
+    "description": "Develops polished Android/iOS and cross-platform mobile applications.",
+    "avg_salary_lpa": "6 \u2013 19 LPA",
+    "category": "Mobile",
+    "required_skills": [
+      {
+        "skill": "Kotlin",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Swift",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "JavaScript",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "React",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Git",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Authentication",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Responsive Design",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Unit Testing",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "NLP Engineer",
+    "description": "Specializes in text understanding, transformers, search, and conversational AI.",
+    "avg_salary_lpa": "10 \u2013 26 LPA",
+    "category": "AI / Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "NLP",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "LLMs",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "PyTorch",
+        "weight": 0.9,
+        "required_level": 3
+      },
+      {
+        "skill": "Deep Learning",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Machine Learning",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "RAG",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "scikit-learn",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Statistics",
+        "weight": 0.8,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "description": "Trains and deploys detection, OCR, and visual inspection pipelines.",
+    "avg_salary_lpa": "9 \u2013 25 LPA",
+    "category": "AI / Data",
+    "required_skills": [
+      {
+        "skill": "Python",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Computer Vision",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Deep Learning",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "PyTorch",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "TensorFlow",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "NumPy",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Linux",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "MLOps",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Database Reliability Engineer",
+    "description": "Tunes schemas, query plans, backups, and high-availability clusters.",
+    "avg_salary_lpa": "7 \u2013 20 LPA",
+    "category": "Cloud",
+    "required_skills": [
+      {
+        "skill": "SQL",
+        "weight": 1.0,
+        "required_level": 5
+      },
+      {
+        "skill": "PostgreSQL",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "MySQL",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Database Design",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Linux",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Redis",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Monitoring",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Bash",
+        "weight": 0.7,
+        "required_level": 3
+      }
+    ]
+  },
+  {
+    "title": "Solutions Architect",
+    "description": "Translates business requirements into secure, scalable cloud architectures.",
+    "avg_salary_lpa": "15 \u2013 38 LPA",
+    "category": "Cloud",
+    "required_skills": [
+      {
+        "skill": "System Design",
+        "weight": 1.0,
+        "required_level": 5
+      },
+      {
+        "skill": "AWS",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Azure",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Microservices",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "Docker",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Kubernetes",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Cybersecurity",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "Communication",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Stakeholder Management",
+        "weight": 0.9,
+        "required_level": 4
+      }
+    ]
+  },
+  {
+    "title": "Technical Product Manager",
+    "description": "Owns roadmap, PRDs, engineering alignment, and measurable launch outcomes.",
+    "avg_salary_lpa": "12 \u2013 30 LPA",
+    "category": "Product",
+    "required_skills": [
+      {
+        "skill": "Product Thinking",
+        "weight": 1.0,
+        "required_level": 5
+      },
+      {
+        "skill": "Communication",
+        "weight": 1.0,
+        "required_level": 5
+      },
+      {
+        "skill": "Stakeholder Management",
+        "weight": 1.0,
+        "required_level": 4
+      },
+      {
+        "skill": "Agile",
+        "weight": 0.9,
+        "required_level": 4
+      },
+      {
+        "skill": "SQL",
+        "weight": 0.7,
+        "required_level": 3
+      },
+      {
+        "skill": "Data Visualization",
+        "weight": 0.8,
+        "required_level": 3
+      },
+      {
+        "skill": "REST APIs",
+        "weight": 0.6,
+        "required_level": 2
+      },
+      {
+        "skill": "Leadership",
+        "weight": 0.9,
+        "required_level": 4
+      }
+    ]
+  }
+]

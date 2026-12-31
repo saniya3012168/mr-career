@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sim-backend",
+    "role": "Backend Developer",
+    "title": "Friday 4 PM Production Latency Spike",
+    "summary": "Your checkout API P95 latency suddenly spiked from 120ms to 3.4s after a deploy. Work through 3 high-stakes decisions.",
+    "duration_min": 10,
+    "scenarios": [
+      {
+        "step": 1,
+        "context": "Slack alert: Checkout endpoint is timing out for 18% of requests right after PR #482 merged.",
+        "prompt": "What is your very first action?",
+        "options": [
+          {
+            "text": "Check metrics/logs (DB slow queries, CPU, error rate) and prepare rollback if needed.",
+            "score": 35,
+            "feedback": "Strong SRE instinct: observe before guessing and protect users with a rollback plan."
+          },
+          {
+            "text": "Immediately restart all servers without checking logs.",
+            "score": 10,
+            "feedback": "Restarting wipes ephemeral clues and may not solve an inefficient query or bad code."
+          },
+          {
+            "text": "Ask frontend team to increase HTTP timeout to 30 seconds.",
+            "score": 5,
+            "feedback": "Masking timeouts makes user experience worse and piles up open connections."
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "context": "Logs reveal a new query joining `orders` and `payments` without an index on `payment_ref` doing full table scans.",
+        "prompt": "How do you mitigate safely in production?",
+        "options": [
+          {
+            "text": "Rollback PR #482 or ship `CREATE INDEX CONCURRENTLY` after confirming lock safety.",
+            "score": 35,
+            "feedback": "Excellent! `CONCURRENTLY` avoids blocking production writes while fixing the root cause."
+          },
+          {
+            "text": "Drop old historical rows from `orders` to shrink the table.",
+            "score": 0,
+            "feedback": "Never delete production financial data to speed up a query."
+          },
+          {
+            "text": "Add a blocking `CREATE INDEX` directly inside the peak traffic window.",
+            "score": 15,
+            "feedback": "A standard index build can lock writes in Postgres during peak hours."
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "context": "Latency returns to 95ms. Your manager asks for a post-mortem update.",
+        "prompt": "What do you include in the post-mortem?",
+        "options": [
+          {
+            "text": "Blameless timeline, root cause, user impact, and preventive action items (EXPLAIN check in CI).",
+            "score": 30,
+            "feedback": "Textbook engineering leadership: blameless, measurable, and systemic prevention."
+          },
+          {
+            "text": "Name the developer who merged PR #482 and ask them to be careful.",
+            "score": 5,
+            "feedback": "Blame culture hides future risks instead of fixing process gaps."
+          },
+          {
+            "text": "Just post 'Fixed!' and close the ticket.",
+            "score": 10,
+            "feedback": "Without action items, the same regression will happen again."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sim-ml",
+    "role": "ML Engineer",
+    "title": "Model Accuracy Dropped After Launch",
+    "summary": "Your resume-screening ML model scored 94% offline, but recruiters report poor rankings in week 1.",
+    "duration_min": 8,
+    "scenarios": [
+      {
+        "step": 1,
+        "context": "Offline AUC was 0.94, yet real-world precision plunged to 0.58.",
+        "prompt": "What is the most likely culprit to inspect first?",
+        "options": [
+          {
+            "text": "Train-serve skew, data leakage in offline split, or feature distribution drift.",
+            "score": 35,
+            "feedback": "Spot on! Most sudden offline-vs-online drops come from leakage or skew."
+          },
+          {
+            "text": "Immediately train a 10x bigger neural network.",
+            "score": 10,
+            "feedback": "Scaling model size amplifies leakage/skew instead of diagnosing it."
+          },
+          {
+            "text": "Tell recruiters to lower their expectations.",
+            "score": 0,
+            "feedback": "Ignoring user feedback erodes trust in ML products."
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "context": "You discover `hire_date` leaked indirectly via an encoded feature during preprocessing.",
+        "prompt": "How do you fix your evaluation pipeline?",
+        "options": [
+          {
+            "text": "Remove leaky feature, fit preprocessing strictly on time-split train fold, and re-benchmark.",
+            "score": 35,
+            "feedback": "Clean ML engineering! Time-based splits mimic production reality."
+          },
+          {
+            "text": "Add more regularization while keeping the leaky feature.",
+            "score": 10,
+            "feedback": "Regularization does not eliminate target leakage."
+          },
+          {
+            "text": "Randomly drop 20% of validation rows.",
+            "score": 5,
+            "feedback": "This corrupts metrics without solving leakage."
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "context": "Clean model is redeployed with 0.86 real AUC.",
+        "prompt": "How do you prevent this permanently?",
+        "options": [
+          {
+            "text": "Add automated drift checks, feature schema tests, and shadow-mode rollout before full traffic.",
+            "score": 30,
+            "feedback": "Mature MLOps discipline keeps production models trustworthy."
+          },
+          {
+            "text": "Check accuracy manually once a quarter.",
+            "score": 10,
+            "feedback": "Quarterly checks catch silent failures far too late."
+          },
+          {
+            "text": "Disable retraining forever.",
+            "score": 5,
+            "feedback": "Models decay over time as hiring language and skills evolve."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sim-data",
+    "role": "Data Analyst",
+    "title": "Executive Dashboard Contradicts Finance",
+    "summary": "The VP notices your conversion & revenue numbers differ by 12% from Finance's sheet before a board review.",
+    "duration_min": 8,
+    "scenarios": [
+      {
+        "step": 1,
+        "context": "Your Power BI report shows \u20b942L monthly revenue; Finance reports \u20b937.5L.",
+        "prompt": "How do you investigate the \u20b94.5L discrepancy?",
+        "options": [
+          {
+            "text": "Reconcile filters: refunds, cancelled orders, timezone cutoffs, and duplicate JOIN rows.",
+            "score": 35,
+            "feedback": "Systematic reconciliation finds metric definition and SQL join bugs quickly."
+          },
+          {
+            "text": "Multiply your numbers by 0.89 so they match Finance.",
+            "score": 0,
+            "feedback": "Hardcoding arbitrary scaling destroys data integrity."
+          },
+          {
+            "text": "Delete the Finance spreadsheet.",
+            "score": 0,
+            "feedback": "Always reconcile objectively across stakeholders."
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "context": "You find a LEFT JOIN against `coupons` duplicated multi-coupon orders and omitted refunds.",
+        "prompt": "How do you correct the SQL query?",
+        "options": [
+          {
+            "text": "Pre-aggregate coupons by `order_id`, subtract refunds, and validate totals against Finance ledger.",
+            "score": 35,
+            "feedback": "Perfect! Pre-aggregating avoids fan-out double counting."
+          },
+          {
+            "text": "Use `SELECT DISTINCT *` and hope duplicates disappear.",
+            "score": 10,
+            "feedback": "DISTINCT hides join flaws and can drop valid rows."
+          },
+          {
+            "text": "Remove the coupons table completely without checking.",
+            "score": 15,
+            "feedback": "Always verify whether discount logic still impacts net revenue."
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "context": "Both reports now match to the rupee.",
+        "prompt": "What final deliverable builds executive trust?",
+        "options": [
+          {
+            "text": "Document one metric dictionary (Net Revenue formula) + add automated row-count/delta checks.",
+            "score": 30,
+            "feedback": "A shared semantic layer ensures single-source-of-truth reporting."
+          },
+          {
+            "text": "Send a screenshot with no explanation.",
+            "score": 10,
+            "feedback": "Stakeholders need confidence in why the fix holds going forward."
+          },
+          {
+            "text": "Hide the change log.",
+            "score": 0,
+            "feedback": "Transparency builds long-term analytics credibility."
+          }
+        ]
+      }
+    ]
+  }
+]

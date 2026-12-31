@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Priya Nair",
+    "email": "priya@mrcareer.in",
+    "title": "Senior Software Architect & Full-Stack Mentor",
+    "avatar_url": "/assets/priya.jpg",
+    "bio": "11+ years scaling distributed products at Bengaluru SaaS leaders. Specializes in resume positioning, system design interviews, and React/Node architecture reviews.",
+    "specializations": [
+      "Full Stack",
+      "System Design",
+      "Resume Review",
+      "Mock Interviews"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "modes": [
+      "chat",
+      "audio",
+      "video"
+    ],
+    "experience_years": 11,
+    "rate_per_min": 30,
+    "slot_price_15m": 349,
+    "slot_price_30m": 599,
+    "slot_price_60m": 999,
+    "commission_pct": 20,
+    "status": "online",
+    "rating_avg": 4.9,
+    "reviews_count": 148,
+    "total_sessions": 412
+  },
+  {
+    "name": "Arjun Mehta",
+    "email": "arjun@mrcareer.in",
+    "title": "Principal AI / ML Director & GenAI Coach",
+    "avatar_url": "/assets/arjun.jpg",
+    "bio": "Ex-Google Research engineer helping students and working devs transition into ML Engineer, NLP, and GenAI/RAG roles with production portfolio projects.",
+    "specializations": [
+      "AI / ML",
+      "GenAI & LLMs",
+      "Portfolio Review",
+      "Career Switch"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "modes": [
+      "chat",
+      "audio",
+      "video"
+    ],
+    "experience_years": 12,
+    "rate_per_min": 45,
+    "slot_price_15m": 499,
+    "slot_price_30m": 899,
+    "slot_price_60m": 1599,
+    "commission_pct": 22,
+    "status": "online",
+    "rating_avg": 4.95,
+    "reviews_count": 112,
+    "total_sessions": 286
+  },
+  {
+    "name": "Meera Kulkarni",
+    "email": "meera@mrcareer.in",
+    "title": "Lead HR Strategist & Executive Interview Coach",
+    "avatar_url": "/assets/meera.jpg",
+    "bio": "15 years hiring across top Indian tech companies. Expert in behavioral STAR storytelling, salary negotiation, and final-round executive confidence.",
+    "specializations": [
+      "HR Prep",
+      "Salary Negotiation",
+      "Behavioral",
+      "Freshers Placement"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "modes": [
+      "chat",
+      "audio",
+      "video"
+    ],
+    "experience_years": 15,
+    "rate_per_min": 25,
+    "slot_price_15m": 299,
+    "slot_price_30m": 499,
+    "slot_price_60m": 849,
+    "commission_pct": 18,
+    "status": "online",
+    "rating_avg": 4.88,
+    "reviews_count": 203,
+    "total_sessions": 584
+  },
+  {
+    "name": "Rohan Deshmukh",
+    "email": "rohan@mrcareer.in",
+    "title": "Staff Backend Engineer & DSA Specialist",
+    "avatar_url": "/assets/rohan.jpg",
+    "bio": "Mentored 300+ engineers to crack SDE-1/SDE-2 coding rounds at product startups. Focused on Python, Java, SQL tuning, and clean API design.",
+    "specializations": [
+      "DSA",
+      "Backend",
+      "SQL",
+      "Coding Rounds"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "modes": [
+      "chat",
+      "video"
+    ],
+    "experience_years": 9,
+    "rate_per_min": 28,
+    "slot_price_15m": 329,
+    "slot_price_30m": 549,
+    "slot_price_60m": 949,
+    "commission_pct": 20,
+    "status": "busy",
+    "rating_avg": 4.82,
+    "reviews_count": 94,
+    "total_sessions": 241
+  },
+  {
+    "name": "Kavya Iyer",
+    "email": "kavya@mrcareer.in",
+    "title": "Data Science Lead & Analytics Mentor",
+    "avatar_url": "/assets/kavya.jpg",
+    "bio": "Specializes in Data Analyst, Product Analyst, and BI roadmaps\u2014case studies, SQL live drills, Power BI storytelling, and internship prep.",
+    "specializations": [
+      "Data Science",
+      "Analytics",
+      "SQL",
+      "Case Studies"
+    ],
+    "languages": [
+      "English",
+      "Tamil",
+      "Hindi"
+    ],
+    "modes": [
+      "chat",
+      "audio",
+      "video"
+    ],
+    "experience_years": 8,
+    "rate_per_min": 22,
+    "slot_price_15m": 249,
+    "slot_price_30m": 449,
+    "slot_price_60m": 799,
+    "commission_pct": 20,
+    "status": "online",
+    "rating_avg": 4.86,
+    "reviews_count": 76,
+    "total_sessions": 195
+  },
+  {
+    "name": "Vikramaditya Rao",
+    "email": "vikram@mrcareer.in",
+    "title": "Principal Cloud, DevOps & Security Architect",
+    "avatar_url": "/assets/vikram.jpg",
+    "bio": "AWS & Kubernetes certified architect guiding freshers and sysadmins into Cloud/SRE and Cybersecurity engineering with real lab reviews.",
+    "specializations": [
+      "Cloud & DevOps",
+      "AWS",
+      "Kubernetes",
+      "Cybersecurity"
+    ],
+    "languages": [
+      "English",
+      "Telugu",
+      "Hindi"
+    ],
+    "modes": [
+      "chat",
+      "audio",
+      "video"
+    ],
+    "experience_years": 13,
+    "rate_per_min": 35,
+    "slot_price_15m": 399,
+    "slot_price_30m": 699,
+    "slot_price_60m": 1249,
+    "commission_pct": 20,
+    "status": "offline",
+    "rating_avg": 4.9,
+    "reviews_count": 88,
+    "total_sessions": 220
+  }
+]

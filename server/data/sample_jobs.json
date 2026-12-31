@@ -1,0 +1,852 @@
+[
+  {
+    "title": "Full Stack Developer",
+    "company": "Infosys",
+    "location": "Bengaluru",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Infosys is hiring a Full Stack Developer in Bengaluru to work on high-scale products requiring JavaScript, TypeScript, React, Node.js.",
+    "apply_url": "https://careers.example.in/infosys/101",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Associate Backend Developer",
+    "company": "Swiggy",
+    "location": "Chennai",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Swiggy is hiring a Backend Developer in Chennai to work on high-scale products requiring Python, Flask, FastAPI, REST APIs.",
+    "apply_url": "https://careers.example.in/swiggy/102",
+    "required_skills": [
+      "Python",
+      "Flask",
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "PhonePe",
+    "location": "Hyderabad",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "PhonePe is hiring a Frontend Developer in Hyderabad to work on high-scale products requiring HTML, CSS, JavaScript, TypeScript.",
+    "apply_url": "https://careers.example.in/phonepe/103",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js"
+    ]
+  },
+  {
+    "title": "Associate Data Analyst",
+    "company": "Zoho",
+    "location": "Pune",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Zoho is hiring a Data Analyst in Pune to work on high-scale products requiring SQL, Python, Pandas, Excel.",
+    "apply_url": "https://careers.example.in/zoho/104",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Power BI",
+      "Tableau"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Microsoft IDC",
+    "location": "Remote (India)",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Microsoft IDC is hiring a Data Scientist in Remote (India) to work on high-scale products requiring Python, SQL, Pandas, NumPy.",
+    "apply_url": "https://careers.example.in/microsoft-idc/105",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Associate ML Engineer",
+    "company": "Paytm",
+    "location": "Delhi NCR",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Paytm is hiring a ML Engineer in Delhi NCR to work on high-scale products requiring Python, Machine Learning, Deep Learning, PyTorch.",
+    "apply_url": "https://careers.example.in/paytm/106",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "scikit-learn",
+      "MLOps"
+    ]
+  },
+  {
+    "title": "AI / GenAI Engineer",
+    "company": "Postman",
+    "location": "Mumbai",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Postman is hiring a AI / GenAI Engineer in Mumbai to work on high-scale products requiring Python, LLMs, RAG, Prompt Engineering.",
+    "apply_url": "https://careers.example.in/postman/107",
+    "required_skills": [
+      "Python",
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "NLP",
+      "FastAPI"
+    ]
+  },
+  {
+    "title": "Associate Cloud / DevOps Engineer",
+    "company": "TCS Digital",
+    "location": "Bengaluru",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "TCS Digital is hiring a Cloud / DevOps Engineer in Bengaluru to work on high-scale products requiring Linux, Docker, Kubernetes, AWS.",
+    "apply_url": "https://careers.example.in/tcs-digital/108",
+    "required_skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "title": "Software Development Engineer (SDE)",
+    "company": "Zomato",
+    "location": "Chennai",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Zomato is hiring a Software Development Engineer (SDE) in Chennai to work on high-scale products requiring DSA, OOP, Java, C++.",
+    "apply_url": "https://careers.example.in/zomato/109",
+    "required_skills": [
+      "DSA",
+      "OOP",
+      "Java",
+      "C++",
+      "Python",
+      "System Design"
+    ]
+  },
+  {
+    "title": "Associate Java Backend Engineer",
+    "company": "CRED",
+    "location": "Hyderabad",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "CRED is hiring a Java Backend Engineer in Hyderabad to work on high-scale products requiring Java, Spring Boot, Microservices, REST APIs.",
+    "apply_url": "https://careers.example.in/cred/110",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "Meesho",
+    "location": "Pune",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Meesho is hiring a Cybersecurity Analyst in Pune to work on high-scale products requiring Cybersecurity, OWASP, Computer Networks, Linux.",
+    "apply_url": "https://careers.example.in/meesho/111",
+    "required_skills": [
+      "Cybersecurity",
+      "OWASP",
+      "Computer Networks",
+      "Linux",
+      "Python",
+      "Bash"
+    ]
+  },
+  {
+    "title": "Associate Data Engineer",
+    "company": "Google India",
+    "location": "Remote (India)",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Google India is hiring a Data Engineer in Remote (India) to work on high-scale products requiring Python, SQL, Snowflake, PostgreSQL.",
+    "apply_url": "https://careers.example.in/google-india/112",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Product Analyst",
+    "company": "Groww",
+    "location": "Delhi NCR",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Groww is hiring a Product Analyst in Delhi NCR to work on high-scale products requiring SQL, Excel, Python, Power BI.",
+    "apply_url": "https://careers.example.in/groww/113",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Power BI",
+      "Statistics",
+      "Product Thinking"
+    ]
+  },
+  {
+    "title": "Associate QA Automation Engineer",
+    "company": "BrowserStack",
+    "location": "Mumbai",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "BrowserStack is hiring a QA Automation Engineer in Mumbai to work on high-scale products requiring Unit Testing, Python, JavaScript, REST APIs.",
+    "apply_url": "https://careers.example.in/browserstack/114",
+    "required_skills": [
+      "Unit Testing",
+      "Python",
+      "JavaScript",
+      "REST APIs",
+      "CI/CD",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Mobile App Developer",
+    "company": "Razorpay",
+    "location": "Bengaluru",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Razorpay is hiring a Mobile App Developer in Bengaluru to work on high-scale products requiring Kotlin, Swift, JavaScript, React.",
+    "apply_url": "https://careers.example.in/razorpay/115",
+    "required_skills": [
+      "Kotlin",
+      "Swift",
+      "JavaScript",
+      "React",
+      "REST APIs",
+      "Git"
+    ]
+  },
+  {
+    "title": "Associate NLP Engineer",
+    "company": "Flipkart",
+    "location": "Chennai",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Flipkart is hiring a NLP Engineer in Chennai to work on high-scale products requiring Python, NLP, LLMs, PyTorch.",
+    "apply_url": "https://careers.example.in/flipkart/116",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "LLMs",
+      "PyTorch",
+      "Deep Learning",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "company": "Freshworks",
+    "location": "Hyderabad",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Freshworks is hiring a Computer Vision Engineer in Hyderabad to work on high-scale products requiring Python, Computer Vision, Deep Learning, PyTorch.",
+    "apply_url": "https://careers.example.in/freshworks/117",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "NumPy"
+    ]
+  },
+  {
+    "title": "Associate Database Reliability Engineer",
+    "company": "Atlassian India",
+    "location": "Pune",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Atlassian India is hiring a Database Reliability Engineer in Pune to work on high-scale products requiring SQL, PostgreSQL, MySQL, Database Design.",
+    "apply_url": "https://careers.example.in/atlassian-india/118",
+    "required_skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "Database Design",
+      "Linux",
+      "Redis"
+    ]
+  },
+  {
+    "title": "Solutions Architect",
+    "company": "Amazon India",
+    "location": "Remote (India)",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Amazon India is hiring a Solutions Architect in Remote (India) to work on high-scale products requiring System Design, AWS, Azure, Microservices.",
+    "apply_url": "https://careers.example.in/amazon-india/119",
+    "required_skills": [
+      "System Design",
+      "AWS",
+      "Azure",
+      "Microservices",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Associate Technical Product Manager",
+    "company": "Zerodha",
+    "location": "Delhi NCR",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Zerodha is hiring a Technical Product Manager in Delhi NCR to work on high-scale products requiring Product Thinking, Communication, Stakeholder Management, Agile.",
+    "apply_url": "https://careers.example.in/zerodha/120",
+    "required_skills": [
+      "Product Thinking",
+      "Communication",
+      "Stakeholder Management",
+      "Agile",
+      "SQL",
+      "Data Visualization"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Infosys",
+    "location": "Mumbai",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Infosys is hiring a Full Stack Developer in Mumbai to work on high-scale products requiring JavaScript, TypeScript, React, Node.js.",
+    "apply_url": "https://careers.example.in/infosys/121",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Associate Backend Developer",
+    "company": "Swiggy",
+    "location": "Bengaluru",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Swiggy is hiring a Backend Developer in Bengaluru to work on high-scale products requiring Python, Flask, FastAPI, REST APIs.",
+    "apply_url": "https://careers.example.in/swiggy/122",
+    "required_skills": [
+      "Python",
+      "Flask",
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "PhonePe",
+    "location": "Chennai",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "PhonePe is hiring a Frontend Developer in Chennai to work on high-scale products requiring HTML, CSS, JavaScript, TypeScript.",
+    "apply_url": "https://careers.example.in/phonepe/123",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js"
+    ]
+  },
+  {
+    "title": "Associate Data Analyst",
+    "company": "Zoho",
+    "location": "Hyderabad",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Zoho is hiring a Data Analyst in Hyderabad to work on high-scale products requiring SQL, Python, Pandas, Excel.",
+    "apply_url": "https://careers.example.in/zoho/124",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Power BI",
+      "Tableau"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Microsoft IDC",
+    "location": "Pune",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Microsoft IDC is hiring a Data Scientist in Pune to work on high-scale products requiring Python, SQL, Pandas, NumPy.",
+    "apply_url": "https://careers.example.in/microsoft-idc/125",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Associate ML Engineer",
+    "company": "Paytm",
+    "location": "Remote (India)",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Paytm is hiring a ML Engineer in Remote (India) to work on high-scale products requiring Python, Machine Learning, Deep Learning, PyTorch.",
+    "apply_url": "https://careers.example.in/paytm/126",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "scikit-learn",
+      "MLOps"
+    ]
+  },
+  {
+    "title": "AI / GenAI Engineer",
+    "company": "Postman",
+    "location": "Delhi NCR",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Postman is hiring a AI / GenAI Engineer in Delhi NCR to work on high-scale products requiring Python, LLMs, RAG, Prompt Engineering.",
+    "apply_url": "https://careers.example.in/postman/127",
+    "required_skills": [
+      "Python",
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "NLP",
+      "FastAPI"
+    ]
+  },
+  {
+    "title": "Associate Cloud / DevOps Engineer",
+    "company": "TCS Digital",
+    "location": "Mumbai",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "TCS Digital is hiring a Cloud / DevOps Engineer in Mumbai to work on high-scale products requiring Linux, Docker, Kubernetes, AWS.",
+    "apply_url": "https://careers.example.in/tcs-digital/128",
+    "required_skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "title": "Software Development Engineer (SDE)",
+    "company": "Zomato",
+    "location": "Bengaluru",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Zomato is hiring a Software Development Engineer (SDE) in Bengaluru to work on high-scale products requiring DSA, OOP, Java, C++.",
+    "apply_url": "https://careers.example.in/zomato/129",
+    "required_skills": [
+      "DSA",
+      "OOP",
+      "Java",
+      "C++",
+      "Python",
+      "System Design"
+    ]
+  },
+  {
+    "title": "Associate Java Backend Engineer",
+    "company": "CRED",
+    "location": "Chennai",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "CRED is hiring a Java Backend Engineer in Chennai to work on high-scale products requiring Java, Spring Boot, Microservices, REST APIs.",
+    "apply_url": "https://careers.example.in/cred/130",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "Meesho",
+    "location": "Hyderabad",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Meesho is hiring a Cybersecurity Analyst in Hyderabad to work on high-scale products requiring Cybersecurity, OWASP, Computer Networks, Linux.",
+    "apply_url": "https://careers.example.in/meesho/131",
+    "required_skills": [
+      "Cybersecurity",
+      "OWASP",
+      "Computer Networks",
+      "Linux",
+      "Python",
+      "Bash"
+    ]
+  },
+  {
+    "title": "Associate Data Engineer",
+    "company": "Google India",
+    "location": "Pune",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Google India is hiring a Data Engineer in Pune to work on high-scale products requiring Python, SQL, Snowflake, PostgreSQL.",
+    "apply_url": "https://careers.example.in/google-india/132",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Product Analyst",
+    "company": "Groww",
+    "location": "Remote (India)",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Groww is hiring a Product Analyst in Remote (India) to work on high-scale products requiring SQL, Excel, Python, Power BI.",
+    "apply_url": "https://careers.example.in/groww/133",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Power BI",
+      "Statistics",
+      "Product Thinking"
+    ]
+  },
+  {
+    "title": "Associate QA Automation Engineer",
+    "company": "BrowserStack",
+    "location": "Delhi NCR",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "BrowserStack is hiring a QA Automation Engineer in Delhi NCR to work on high-scale products requiring Unit Testing, Python, JavaScript, REST APIs.",
+    "apply_url": "https://careers.example.in/browserstack/134",
+    "required_skills": [
+      "Unit Testing",
+      "Python",
+      "JavaScript",
+      "REST APIs",
+      "CI/CD",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Mobile App Developer",
+    "company": "Razorpay",
+    "location": "Mumbai",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Razorpay is hiring a Mobile App Developer in Mumbai to work on high-scale products requiring Kotlin, Swift, JavaScript, React.",
+    "apply_url": "https://careers.example.in/razorpay/135",
+    "required_skills": [
+      "Kotlin",
+      "Swift",
+      "JavaScript",
+      "React",
+      "REST APIs",
+      "Git"
+    ]
+  },
+  {
+    "title": "Associate NLP Engineer",
+    "company": "Flipkart",
+    "location": "Bengaluru",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Flipkart is hiring a NLP Engineer in Bengaluru to work on high-scale products requiring Python, NLP, LLMs, PyTorch.",
+    "apply_url": "https://careers.example.in/flipkart/136",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "LLMs",
+      "PyTorch",
+      "Deep Learning",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "company": "Freshworks",
+    "location": "Chennai",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Freshworks is hiring a Computer Vision Engineer in Chennai to work on high-scale products requiring Python, Computer Vision, Deep Learning, PyTorch.",
+    "apply_url": "https://careers.example.in/freshworks/137",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "NumPy"
+    ]
+  },
+  {
+    "title": "Associate Database Reliability Engineer",
+    "company": "Atlassian India",
+    "location": "Hyderabad",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Atlassian India is hiring a Database Reliability Engineer in Hyderabad to work on high-scale products requiring SQL, PostgreSQL, MySQL, Database Design.",
+    "apply_url": "https://careers.example.in/atlassian-india/138",
+    "required_skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "Database Design",
+      "Linux",
+      "Redis"
+    ]
+  },
+  {
+    "title": "Solutions Architect",
+    "company": "Amazon India",
+    "location": "Pune",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Amazon India is hiring a Solutions Architect in Pune to work on high-scale products requiring System Design, AWS, Azure, Microservices.",
+    "apply_url": "https://careers.example.in/amazon-india/139",
+    "required_skills": [
+      "System Design",
+      "AWS",
+      "Azure",
+      "Microservices",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Associate Technical Product Manager",
+    "company": "Zerodha",
+    "location": "Remote (India)",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Zerodha is hiring a Technical Product Manager in Remote (India) to work on high-scale products requiring Product Thinking, Communication, Stakeholder Management, Agile.",
+    "apply_url": "https://careers.example.in/zerodha/140",
+    "required_skills": [
+      "Product Thinking",
+      "Communication",
+      "Stakeholder Management",
+      "Agile",
+      "SQL",
+      "Data Visualization"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Infosys",
+    "location": "Delhi NCR",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Infosys is hiring a Full Stack Developer in Delhi NCR to work on high-scale products requiring JavaScript, TypeScript, React, Node.js.",
+    "apply_url": "https://careers.example.in/infosys/141",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Associate Backend Developer",
+    "company": "Swiggy",
+    "location": "Mumbai",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Swiggy is hiring a Backend Developer in Mumbai to work on high-scale products requiring Python, Flask, FastAPI, REST APIs.",
+    "apply_url": "https://careers.example.in/swiggy/142",
+    "required_skills": [
+      "Python",
+      "Flask",
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "PhonePe",
+    "location": "Bengaluru",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "PhonePe is hiring a Frontend Developer in Bengaluru to work on high-scale products requiring HTML, CSS, JavaScript, TypeScript.",
+    "apply_url": "https://careers.example.in/phonepe/143",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js"
+    ]
+  },
+  {
+    "title": "Associate Data Analyst",
+    "company": "Zoho",
+    "location": "Chennai",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Zoho is hiring a Data Analyst in Chennai to work on high-scale products requiring SQL, Python, Pandas, Excel.",
+    "apply_url": "https://careers.example.in/zoho/144",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Power BI",
+      "Tableau"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Microsoft IDC",
+    "location": "Hyderabad",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "Microsoft IDC is hiring a Data Scientist in Hyderabad to work on high-scale products requiring Python, SQL, Pandas, NumPy.",
+    "apply_url": "https://careers.example.in/microsoft-idc/145",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Associate ML Engineer",
+    "company": "Paytm",
+    "location": "Pune",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Paytm is hiring a ML Engineer in Pune to work on high-scale products requiring Python, Machine Learning, Deep Learning, PyTorch.",
+    "apply_url": "https://careers.example.in/paytm/146",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "scikit-learn",
+      "MLOps"
+    ]
+  },
+  {
+    "title": "AI / GenAI Engineer",
+    "company": "Postman",
+    "location": "Remote (India)",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "Postman is hiring a AI / GenAI Engineer in Remote (India) to work on high-scale products requiring Python, LLMs, RAG, Prompt Engineering.",
+    "apply_url": "https://careers.example.in/postman/147",
+    "required_skills": [
+      "Python",
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "NLP",
+      "FastAPI"
+    ]
+  },
+  {
+    "title": "Associate Cloud / DevOps Engineer",
+    "company": "TCS Digital",
+    "location": "Delhi NCR",
+    "experience_level": "Senior / 4+ yrs",
+    "salary_range": "22 \u2013 38 LPA",
+    "description": "TCS Digital is hiring a Cloud / DevOps Engineer in Delhi NCR to work on high-scale products requiring Linux, Docker, Kubernetes, AWS.",
+    "apply_url": "https://careers.example.in/tcs-digital/148",
+    "required_skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "title": "Software Development Engineer (SDE)",
+    "company": "Zomato",
+    "location": "Mumbai",
+    "experience_level": "Fresher / 0-2 yrs",
+    "salary_range": "6 \u2013 12 LPA",
+    "description": "Zomato is hiring a Software Development Engineer (SDE) in Mumbai to work on high-scale products requiring DSA, OOP, Java, C++.",
+    "apply_url": "https://careers.example.in/zomato/149",
+    "required_skills": [
+      "DSA",
+      "OOP",
+      "Java",
+      "C++",
+      "Python",
+      "System Design"
+    ]
+  },
+  {
+    "title": "Associate Java Backend Engineer",
+    "company": "CRED",
+    "location": "Bengaluru",
+    "experience_level": "Mid-level / 2-4 yrs",
+    "salary_range": "12 \u2013 22 LPA",
+    "description": "CRED is hiring a Java Backend Engineer in Bengaluru to work on high-scale products requiring Java, Spring Boot, Microservices, REST APIs.",
+    "apply_url": "https://careers.example.in/cred/150",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL"
+    ]
+  }
+]

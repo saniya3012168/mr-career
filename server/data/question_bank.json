@@ -1,0 +1,1652 @@
+[
+  {
+    "skill": "Python",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Python works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Python",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Python",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Python, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Python",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Python",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Python over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Python",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Python",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Python that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Python",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Python",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Python skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Python",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Python skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how JavaScript works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of JavaScript",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with JavaScript, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of JavaScript",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing JavaScript over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of JavaScript",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to JavaScript that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of JavaScript",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your JavaScript skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your JavaScript skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how React works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of React",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with React, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of React",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing React over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of React",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to React that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of React",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your React skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "React",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your React skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how SQL works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of SQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with SQL, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of SQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing SQL over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of SQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to SQL that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of SQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your SQL skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "SQL",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your SQL skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how PostgreSQL works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of PostgreSQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with PostgreSQL, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of PostgreSQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing PostgreSQL over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of PostgreSQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to PostgreSQL that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of PostgreSQL",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your PostgreSQL skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your PostgreSQL skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Node.js works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Node.js",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Node.js, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Node.js",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Node.js over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Node.js",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Node.js that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Node.js",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Node.js skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Node.js skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Flask works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Flask",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Flask, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Flask",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Flask over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Flask",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Flask that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Flask",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Flask skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Flask",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Flask skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how REST APIs works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of REST APIs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with REST APIs, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of REST APIs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing REST APIs over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of REST APIs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to REST APIs that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of REST APIs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your REST APIs skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "REST APIs",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your REST APIs skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Docker works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Docker",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Docker, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Docker",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Docker over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Docker",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Docker that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Docker",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Docker skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Docker skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Kubernetes works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Kubernetes",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Kubernetes, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Kubernetes",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Kubernetes over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Kubernetes",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Kubernetes that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Kubernetes",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Kubernetes skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Kubernetes skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how AWS works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of AWS",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with AWS, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of AWS",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing AWS over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of AWS",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to AWS that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of AWS",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your AWS skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your AWS skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Machine Learning works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Machine Learning",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Machine Learning, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Machine Learning",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Machine Learning over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Machine Learning",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Machine Learning that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Machine Learning",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Machine Learning skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Machine Learning skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how LLMs works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of LLMs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with LLMs, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of LLMs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing LLMs over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of LLMs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to LLMs that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of LLMs",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your LLMs skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "LLMs",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your LLMs skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how RAG works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of RAG",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with RAG, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of RAG",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing RAG over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of RAG",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to RAG that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of RAG",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your RAG skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "RAG",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your RAG skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how System Design works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of System Design",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with System Design, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of System Design",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing System Design over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of System Design",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to System Design that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of System Design",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your System Design skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your System Design skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how DSA works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of DSA",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with DSA, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of DSA",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing DSA over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of DSA",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to DSA that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of DSA",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your DSA skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "DSA",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your DSA skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Git works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Git",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Git, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Git",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Git over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Git",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Git that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Git",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Git skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Git",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Git skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how CI/CD works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of CI/CD",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with CI/CD, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of CI/CD",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing CI/CD over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of CI/CD",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to CI/CD that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of CI/CD",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your CI/CD skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your CI/CD skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how NLP works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of NLP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with NLP, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of NLP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing NLP over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of NLP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to NLP that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of NLP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your NLP skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "NLP",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your NLP skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Statistics works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Statistics",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Statistics, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Statistics",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Statistics over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Statistics",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Statistics that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Statistics",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Statistics skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Statistics skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Pandas works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Pandas",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Pandas, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Pandas",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Pandas over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Pandas",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Pandas that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Pandas",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Pandas skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Pandas skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Communication works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Communication",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Communication, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Communication",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Communication over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Communication",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Communication that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Communication",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Communication skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Communication",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Communication skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Leadership works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Leadership",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Leadership, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Leadership",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Leadership over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Leadership",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Leadership that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Leadership",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Leadership skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Leadership",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Leadership skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how Problem Solving works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of Problem Solving",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with Problem Solving, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of Problem Solving",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing Problem Solving over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of Problem Solving",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to Problem Solving that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of Problem Solving",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your Problem Solving skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "Problem Solving",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your Problem Solving skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "tech",
+    "difficulty": "easy",
+    "question": "Explain how OOP works under the hood and one real project where you used it effectively.",
+    "ideal_points": [
+      "Clear conceptual definition of OOP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "What is the most common performance bottleneck with OOP, and how would you diagnose and fix it?",
+    "ideal_points": [
+      "Clear conceptual definition of OOP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "tech",
+    "difficulty": "medium",
+    "question": "Compare two key trade-offs when choosing OOP over alternatives in a production system.",
+    "ideal_points": [
+      "Clear conceptual definition of OOP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "tech",
+    "difficulty": "hard",
+    "question": "Describe a tough bug or failure related to OOP that you resolved. What did you learn?",
+    "ideal_points": [
+      "Clear conceptual definition of OOP",
+      "Concrete project example with metrics/outcome",
+      "Trade-offs or edge-case awareness"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "hr",
+    "difficulty": "easy",
+    "question": "Tell me about a time your OOP skill directly helped resolve a team conflict or tight deadline.",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  },
+  {
+    "skill": "OOP",
+    "type": "hr",
+    "difficulty": "medium",
+    "question": "How do you keep improving your OOP skills while juggling coursework or project deadlines?",
+    "ideal_points": [
+      "Structured using STAR (Situation, Task, Action, Result)",
+      "Clear personal ownership and reflection",
+      "Measurable result or team impact"
+    ]
+  }
+]

@@ -1,0 +1,1435 @@
+[
+  {
+    "title": "Two Sum",
+    "difficulty": "easy",
+    "skill": "DSA",
+    "function_name": "solve",
+    "statement": "Given a list of integers `nums` and an integer `target`, return the sorted indices `[i, j]` of the two numbers that add up to `target`.",
+    "constraints": "2 <= len(nums) <= 10^4. Exactly one valid solution exists.",
+    "examples": [
+      {
+        "input": "{\"nums\": [2, 7, 11, 15], \"target\": 9}",
+        "output": "[0, 1]"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    nums = data['nums']\n    target = data['target']\n    # Return sorted list of two indices\n    seen = {}\n    for i, n in enumerate(nums):\n        diff = target - n\n        if diff in seen:\n            return sorted([seen[diff], i])\n        seen[n] = i\n    return []\n",
+      "javascript": "function solve(data) {\n  const { nums, target } = data;\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const diff = target - nums[i];\n    if (seen.has(diff)) return [seen.get(diff), i].sort((a, b) => a - b);\n    seen.set(nums[i], i);\n  }\n  return [];\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "nums": [
+            2,
+            7,
+            11,
+            15
+          ],
+          "target": 9
+        },
+        [
+          0,
+          1
+        ],
+        false
+      ],
+      [
+        {
+          "nums": [
+            3,
+            2,
+            4
+          ],
+          "target": 6
+        },
+        [
+          1,
+          2
+        ],
+        false
+      ],
+      [
+        {
+          "nums": [
+            3,
+            3
+          ],
+          "target": 6
+        },
+        [
+          0,
+          1
+        ],
+        true
+      ],
+      [
+        {
+          "nums": [
+            -1,
+            -2,
+            -3,
+            -4,
+            -5
+          ],
+          "target": -8
+        },
+        [
+          2,
+          4
+        ],
+        true
+      ],
+      [
+        {
+          "nums": [
+            10,
+            20,
+            30,
+            40
+          ],
+          "target": 50
+        },
+        [
+          1,
+          2
+        ],
+        true
+      ],
+      [
+        {
+          "nums": [
+            0,
+            4,
+            3,
+            0
+          ],
+          "target": 0
+        },
+        [
+          0,
+          3
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Valid Palindrome",
+    "difficulty": "easy",
+    "skill": "Python",
+    "function_name": "solve",
+    "statement": "Given a string `text`, return `true` if it is a palindrome after converting to lowercase and removing non-alphanumeric characters, else `false`.",
+    "constraints": "0 <= len(text) <= 10^5.",
+    "examples": [
+      {
+        "input": "{\"text\": \"A man, a plan, a canal: Panama\"}",
+        "output": "true"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    s = ''.join(ch.lower() for ch in data['text'] if ch.isalnum())\n    return s == s[::-1]\n",
+      "javascript": "function solve(data) {\n  const s = data.text.toLowerCase().replace(/[^a-z0-9]/g, '');\n  return s === s.split('').reverse().join('');\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "text": "A man, a plan, a canal: Panama"
+        },
+        true,
+        false
+      ],
+      [
+        {
+          "text": "race a car"
+        },
+        false,
+        false
+      ],
+      [
+        {
+          "text": ""
+        },
+        true,
+        true
+      ],
+      [
+        {
+          "text": "No 'x' in Nixon"
+        },
+        true,
+        true
+      ],
+      [
+        {
+          "text": "12321"
+        },
+        true,
+        true
+      ],
+      [
+        {
+          "text": "hello world"
+        },
+        false,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Count Vowels",
+    "difficulty": "easy",
+    "skill": "JavaScript",
+    "function_name": "solve",
+    "statement": "Return the total number of vowels (`a, e, i, o, u`, case-insensitive) in the input string `text`.",
+    "constraints": "0 <= len(text) <= 10^5.",
+    "examples": [
+      {
+        "input": "{\"text\": \"Mr.Career AI\"}",
+        "output": "4"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    return sum(1 for c in data['text'].lower() if c in 'aeiou')\n",
+      "javascript": "function solve(data) {\n  return (data.text.match(/[aeiou]/gi) || []).length;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "text": "Mr.Career AI"
+        },
+        4,
+        false
+      ],
+      [
+        {
+          "text": "rhythm"
+        },
+        0,
+        false
+      ],
+      [
+        {
+          "text": "AEIOUaeiou"
+        },
+        10,
+        true
+      ],
+      [
+        {
+          "text": "Bengaluru"
+        },
+        4,
+        true
+      ],
+      [
+        {
+          "text": ""
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "text": "Python Developer"
+        },
+        5,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "FizzBuzz List",
+    "difficulty": "easy",
+    "skill": "Python",
+    "function_name": "solve",
+    "statement": "Given integer `n`, return a list from 1 to `n` replacing multiples of 3 with `'Fizz'`, multiples of 5 with `'Buzz'`, and multiples of both with `'FizzBuzz'`. Other numbers should be strings.",
+    "constraints": "1 <= n <= 1000.",
+    "examples": [
+      {
+        "input": "{\"n\": 5}",
+        "output": "[\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\"]"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    res = []\n    for i in range(1, data['n'] + 1):\n        if i % 15 == 0:\n            res.append('FizzBuzz')\n        elif i % 3 == 0:\n            res.append('Fizz')\n        elif i % 5 == 0:\n            res.append('Buzz')\n        else:\n            res.append(str(i))\n    return res\n",
+      "javascript": "function solve(data) {\n  const res = [];\n  for (let i = 1; i <= data.n; i++) {\n    if (i % 15 === 0) res.push('FizzBuzz');\n    else if (i % 3 === 0) res.push('Fizz');\n    else if (i % 5 === 0) res.push('Buzz');\n    else res.push(String(i));\n  }\n  return res;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "n": 5
+        },
+        [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz"
+        ],
+        false
+      ],
+      [
+        {
+          "n": 3
+        },
+        [
+          "1",
+          "2",
+          "Fizz"
+        ],
+        false
+      ],
+      [
+        {
+          "n": 1
+        },
+        [
+          "1"
+        ],
+        true
+      ],
+      [
+        {
+          "n": 15
+        },
+        [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz",
+          "Fizz",
+          "7",
+          "8",
+          "Fizz",
+          "Buzz",
+          "11",
+          "Fizz",
+          "13",
+          "14",
+          "FizzBuzz"
+        ],
+        true
+      ],
+      [
+        {
+          "n": 6
+        },
+        [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz",
+          "Fizz"
+        ],
+        true
+      ],
+      [
+        {
+          "n": 10
+        },
+        [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz",
+          "Fizz",
+          "7",
+          "8",
+          "Fizz",
+          "Buzz"
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Maximum Element Gap",
+    "difficulty": "easy",
+    "skill": "DSA",
+    "function_name": "solve",
+    "statement": "Given a list of integers `nums`, return `max(nums) - min(nums)`. Return `0` if empty or single element.",
+    "constraints": "0 <= len(nums) <= 10^5.",
+    "examples": [
+      {
+        "input": "{\"nums\": [4, 9, 1, 7]}",
+        "output": "8"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    nums = data['nums']\n    if len(nums) < 2:\n        return 0\n    return max(nums) - min(nums)\n",
+      "javascript": "function solve(data) {\n  if (data.nums.length < 2) return 0;\n  return Math.max(...data.nums) - Math.min(...data.nums);\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "nums": [
+            4,
+            9,
+            1,
+            7
+          ]
+        },
+        8,
+        false
+      ],
+      [
+        {
+          "nums": [
+            5
+          ]
+        },
+        0,
+        false
+      ],
+      [
+        {
+          "nums": []
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "nums": [
+            -10,
+            5,
+            2
+          ]
+        },
+        15,
+        true
+      ],
+      [
+        {
+          "nums": [
+            7,
+            7,
+            7
+          ]
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "nums": [
+            100,
+            1,
+            50
+          ]
+        },
+        99,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Group Anagrams Count",
+    "difficulty": "medium",
+    "skill": "DSA",
+    "function_name": "solve",
+    "statement": "Given a list of lowercase words `words`, return the number of distinct anagram groups.",
+    "constraints": "0 <= len(words) <= 10^4.",
+    "examples": [
+      {
+        "input": "{\"words\": [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]}",
+        "output": "3"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    groups = set(''.join(sorted(w)) for w in data['words'])\n    return len(groups)\n",
+      "javascript": "function solve(data) {\n  const s = new Set(data.words.map(w => w.split('').sort().join('')));\n  return s.size;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "words": [
+            "eat",
+            "tea",
+            "tan",
+            "ate",
+            "nat",
+            "bat"
+          ]
+        },
+        3,
+        false
+      ],
+      [
+        {
+          "words": [
+            "abc",
+            "bca",
+            "cab"
+          ]
+        },
+        1,
+        false
+      ],
+      [
+        {
+          "words": []
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "words": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        3,
+        true
+      ],
+      [
+        {
+          "words": [
+            "listen",
+            "silent",
+            "enlist",
+            "hello"
+          ]
+        },
+        2,
+        true
+      ],
+      [
+        {
+          "words": [
+            "x"
+          ]
+        },
+        1,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Valid Parentheses",
+    "difficulty": "medium",
+    "skill": "DSA",
+    "function_name": "solve",
+    "statement": "Determine if string `s` containing `'()[]{}'` has validly matched and nested brackets.",
+    "constraints": "0 <= len(s) <= 10^4.",
+    "examples": [
+      {
+        "input": "{\"s\": \"({[]})\"}",
+        "output": "true"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    pairs = {')': '(', ']': '[', '}': '{'}\n    st = []\n    for ch in data['s']:\n        if ch in pairs:\n            if not st or st.pop() != pairs[ch]:\n                return False\n        else:\n            st.append(ch)\n    return not st\n",
+      "javascript": "function solve(data) {\n  const pairs = { ')': '(', ']': '[', '}': '{' };\n  const st = [];\n  for (const ch of data.s) {\n    if (pairs[ch]) {\n      if (st.pop() !== pairs[ch]) return false;\n    } else st.push(ch);\n  }\n  return st.length === 0;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "s": "({[]})"
+        },
+        true,
+        false
+      ],
+      [
+        {
+          "s": "([)]"
+        },
+        false,
+        false
+      ],
+      [
+        {
+          "s": "()[]{}"
+        },
+        true,
+        true
+      ],
+      [
+        {
+          "s": "("
+        },
+        false,
+        true
+      ],
+      [
+        {
+          "s": ""
+        },
+        true,
+        true
+      ],
+      [
+        {
+          "s": "{[()]}"
+        },
+        true,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "medium",
+    "skill": "DSA",
+    "function_name": "solve",
+    "statement": "Given daily stock `prices`, return the maximum profit achievable from one buy followed by one sell. Return `0` if no profit is possible.",
+    "constraints": "0 <= len(prices) <= 10^5.",
+    "examples": [
+      {
+        "input": "{\"prices\": [7,1,5,3,6,4]}",
+        "output": "5"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    min_p, best = float('inf'), 0\n    for p in data['prices']:\n        min_p = min(min_p, p)\n        best = max(best, p - min_p)\n    return best\n",
+      "javascript": "function solve(data) {\n  let minP = Infinity, best = 0;\n  for (const p of data.prices) {\n    if (p < minP) minP = p;\n    if (p - minP > best) best = p - minP;\n  }\n  return best;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "prices": [
+            7,
+            1,
+            5,
+            3,
+            6,
+            4
+          ]
+        },
+        5,
+        false
+      ],
+      [
+        {
+          "prices": [
+            7,
+            6,
+            4,
+            3,
+            1
+          ]
+        },
+        0,
+        false
+      ],
+      [
+        {
+          "prices": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        3,
+        true
+      ],
+      [
+        {
+          "prices": [
+            2,
+            4,
+            1
+          ]
+        },
+        2,
+        true
+      ],
+      [
+        {
+          "prices": []
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "prices": [
+            5,
+            5,
+            5
+          ]
+        },
+        0,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Longest Unique Substring Length",
+    "difficulty": "medium",
+    "skill": "JavaScript",
+    "function_name": "solve",
+    "statement": "Return the length of the longest substring without repeating characters in string `s`.",
+    "constraints": "0 <= len(s) <= 10^4.",
+    "examples": [
+      {
+        "input": "{\"s\": \"abcabcbb\"}",
+        "output": "3"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    s = data['s']\n    seen, left, best = {}, 0, 0\n    for right, ch in enumerate(s):\n        if ch in seen and seen[ch] >= left:\n            left = seen[ch] + 1\n        seen[ch] = right\n        best = max(best, right - left + 1)\n    return best\n",
+      "javascript": "function solve(data) {\n  const seen = new Map();\n  let left = 0, best = 0;\n  for (let r = 0; r < data.s.length; r++) {\n    const ch = data.s[r];\n    if (seen.has(ch) && seen.get(ch) >= left) left = seen.get(ch) + 1;\n    seen.set(ch, r);\n    best = Math.max(best, r - left + 1);\n  }\n  return best;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "s": "abcabcbb"
+        },
+        3,
+        false
+      ],
+      [
+        {
+          "s": "bbbbb"
+        },
+        1,
+        false
+      ],
+      [
+        {
+          "s": "pwwkew"
+        },
+        3,
+        true
+      ],
+      [
+        {
+          "s": ""
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "s": "abcdef"
+        },
+        6,
+        true
+      ],
+      [
+        {
+          "s": "dvdf"
+        },
+        3,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Merge Overlapping Intervals",
+    "difficulty": "medium",
+    "skill": "System Design",
+    "function_name": "solve",
+    "statement": "Given a list of `[start, end]` intervals representing booked consultation slots, merge all overlapping intervals and return them sorted.",
+    "constraints": "0 <= len(intervals) <= 10^4.",
+    "examples": [
+      {
+        "input": "{\"intervals\": [[1,3],[2,6],[8,10],[15,18]]}",
+        "output": "[[1,6],[8,10],[15,18]]"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    ints = sorted(data['intervals'])\n    merged = []\n    for s, e in ints:\n        if not merged or s > merged[-1][1]:\n            merged.append([s, e])\n        else:\n            merged[-1][1] = max(merged[-1][1], e)\n    return merged\n",
+      "javascript": "function solve(data) {\n  const ints = [...data.intervals].sort((a, b) => a[0] - b[0]);\n  const merged = [];\n  for (const [s, e] of ints) {\n    if (!merged.length || s > merged[merged.length - 1][1]) merged.push([s, e]);\n    else merged[merged.length - 1][1] = Math.max(merged[merged.length - 1][1], e);\n  }\n  return merged;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        [
+          [
+            1,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            15,
+            18
+          ]
+        ],
+        false
+      ],
+      [
+        {
+          "intervals": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        [
+          [
+            1,
+            5
+          ]
+        ],
+        false
+      ],
+      [
+        {
+          "intervals": []
+        },
+        [],
+        true
+      ],
+      [
+        {
+          "intervals": [
+            [
+              5,
+              8
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        true
+      ],
+      [
+        {
+          "intervals": [
+            [
+              1,
+              10
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        [
+          [
+            1,
+            10
+          ]
+        ],
+        true
+      ],
+      [
+        {
+          "intervals": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        [
+          [
+            1,
+            4
+          ]
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "title": "SQL-Style Top Spender by Dept",
+    "difficulty": "medium",
+    "skill": "SQL",
+    "function_name": "solve",
+    "statement": "Given `rows` (list of `{dept, amount}` dicts), compute total spend per department and return a dict sorted alphabetically by dept name.",
+    "constraints": "Each row has string `dept` and numeric `amount`.",
+    "examples": [
+      {
+        "input": "{\"rows\": [{\"dept\":\"AI\",\"amount\":200},{\"dept\":\"Web\",\"amount\":150},{\"dept\":\"AI\",\"amount\":100}]}",
+        "output": "{\"AI\":300,\"Web\":150}"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    totals = {}\n    for r in data['rows']:\n        totals[r['dept']] = totals.get(r['dept'], 0) + r['amount']\n    return dict(sorted(totals.items()))\n",
+      "javascript": "function solve(data) {\n  const totals = {};\n  for (const r of data.rows) totals[r.dept] = (totals[r.dept] || 0) + r.amount;\n  return Object.fromEntries(Object.keys(totals).sort().map(k => [k, totals[k]]));\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "rows": [
+            {
+              "dept": "AI",
+              "amount": 200
+            },
+            {
+              "dept": "Web",
+              "amount": 150
+            },
+            {
+              "dept": "AI",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "AI": 300,
+          "Web": 150
+        },
+        false
+      ],
+      [
+        {
+          "rows": [
+            {
+              "dept": "Ops",
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "Ops": 50
+        },
+        false
+      ],
+      [
+        {
+          "rows": []
+        },
+        {},
+        true
+      ],
+      [
+        {
+          "rows": [
+            {
+              "dept": "B",
+              "amount": 10
+            },
+            {
+              "dept": "A",
+              "amount": 20
+            },
+            {
+              "dept": "B",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "A": 20,
+          "B": 15
+        },
+        true
+      ],
+      [
+        {
+          "rows": [
+            {
+              "dept": "Data",
+              "amount": 120
+            },
+            {
+              "dept": "Data",
+              "amount": 80
+            }
+          ]
+        },
+        {
+          "Data": 200
+        },
+        true
+      ],
+      [
+        {
+          "rows": [
+            {
+              "dept": "ML",
+              "amount": 0
+            },
+            {
+              "dept": "UI",
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "ML": 0,
+          "UI": 40
+        },
+        true
+      ]
+    ]
+  },
+  {
+    "title": "API Rate Limiter Window",
+    "difficulty": "medium",
+    "skill": "REST APIs",
+    "function_name": "solve",
+    "statement": "Given sorted request `timestamps` (in seconds), window size `window`, and `limit`, return how many requests are **allowed** when enforcing a sliding window cap of `limit` requests inside `(t - window, t]`.",
+    "constraints": "Timestamps are non-decreasing integers.",
+    "examples": [
+      {
+        "input": "{\"timestamps\": [1,2,3,4,12], \"window\": 10, \"limit\": 3}",
+        "output": "4"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    kept = []\n    for t in data['timestamps']:\n        kept = [x for x in kept if x > t - data['window']]\n        if len(kept) < data['limit']:\n            kept.append(t)\n    # Count total allowed by tracking counter\n    kept, allowed = [], 0\n    for t in data['timestamps']:\n        kept = [x for x in kept if x > t - data['window']]\n        if len(kept) < data['limit']:\n            kept.append(t)\n            allowed += 1\n    return allowed\n",
+      "javascript": "function solve(data) {\n  let kept = [], allowed = 0;\n  for (const t of data.timestamps) {\n    kept = kept.filter(x => x > t - data.window);\n    if (kept.length < data.limit) { kept.push(t); allowed++; }\n  }\n  return allowed;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "timestamps": [
+            1,
+            2,
+            3,
+            4,
+            12
+          ],
+          "window": 10,
+          "limit": 3
+        },
+        4,
+        false
+      ],
+      [
+        {
+          "timestamps": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "window": 5,
+          "limit": 2
+        },
+        2,
+        false
+      ],
+      [
+        {
+          "timestamps": [],
+          "window": 10,
+          "limit": 5
+        },
+        0,
+        true
+      ],
+      [
+        {
+          "timestamps": [
+            0,
+            10,
+            20,
+            30
+          ],
+          "window": 5,
+          "limit": 1
+        },
+        4,
+        true
+      ],
+      [
+        {
+          "timestamps": [
+            1,
+            2,
+            3,
+            10,
+            11
+          ],
+          "window": 10,
+          "limit": 2
+        },
+        3,
+        true
+      ],
+      [
+        {
+          "timestamps": [
+            5,
+            6,
+            7
+          ],
+          "window": 1,
+          "limit": 1
+        },
+        3,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Binary Classification F1 Score",
+    "difficulty": "hard",
+    "skill": "Machine Learning",
+    "function_name": "solve",
+    "statement": "Given `y_true` and `y_pred` binary lists (0/1), return the **F1 score** rounded to 2 decimal places. Return `0.0` if precision + recall is 0.",
+    "constraints": "len(y_true) == len(y_pred).",
+    "examples": [
+      {
+        "input": "{\"y_true\": [1,0,1,1], \"y_pred\": [1,0,0,1]}",
+        "output": "0.8"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    tp = sum(1 for a, b in zip(data['y_true'], data['y_pred']) if a == 1 and b == 1)\n    fp = sum(1 for a, b in zip(data['y_true'], data['y_pred']) if a == 0 and b == 1)\n    fn = sum(1 for a, b in zip(data['y_true'], data['y_pred']) if a == 1 and b == 0)\n    if 2 * tp + fp + fn == 0:\n        return 0.0\n    return round((2 * tp) / (2 * tp + fp + fn), 2)\n",
+      "javascript": "function solve(data) {\n  let tp = 0, fp = 0, fn = 0;\n  for (let i = 0; i < data.y_true.length; i++) {\n    const a = data.y_true[i], b = data.y_pred[i];\n    if (a === 1 && b === 1) tp++;\n    else if (a === 0 && b === 1) fp++;\n    else if (a === 1 && b === 0) fn++;\n  }\n  const denom = 2 * tp + fp + fn;\n  return denom === 0 ? 0 : Math.round(((2 * tp) / denom) * 100) / 100;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "y_true": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "y_pred": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        0.8,
+        false
+      ],
+      [
+        {
+          "y_true": [
+            0,
+            0,
+            0
+          ],
+          "y_pred": [
+            0,
+            0,
+            0
+          ]
+        },
+        0.0,
+        false
+      ],
+      [
+        {
+          "y_true": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "y_pred": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        1.0,
+        true
+      ],
+      [
+        {
+          "y_true": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "y_pred": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        0.0,
+        true
+      ],
+      [
+        {
+          "y_true": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y_pred": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        0.67,
+        true
+      ],
+      [
+        {
+          "y_true": [
+            1
+          ],
+          "y_pred": [
+            1
+          ]
+        },
+        1.0,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Cosine Similarity Between Skill Vectors",
+    "difficulty": "hard",
+    "skill": "NLP",
+    "function_name": "solve",
+    "statement": "Compute cosine similarity between two numeric vectors `a` and `b`, rounded to 2 decimal places. Return `0.0` if either vector has zero norm.",
+    "constraints": "len(a) == len(b).",
+    "examples": [
+      {
+        "input": "{\"a\": [1,2,3], \"b\": [1,2,3]}",
+        "output": "1.0"
+      }
+    ],
+    "starter_code": {
+      "python": "import math\ndef solve(data):\n    a, b = data['a'], data['b']\n    dot = sum(x * y for x, y in zip(a, b))\n    na = math.sqrt(sum(x * x for x in a))\n    nb = math.sqrt(sum(y * y for y in b))\n    if na == 0 or nb == 0:\n        return 0.0\n    return round(dot / (na * nb), 2)\n",
+      "javascript": "function solve(data) {\n  const { a, b } = data;\n  let dot = 0, na = 0, nb = 0;\n  for (let i = 0; i < a.length; i++) { dot += a[i]*b[i]; na += a[i]*a[i]; nb += b[i]*b[i]; }\n  if (na === 0 || nb === 0) return 0;\n  return Math.round((dot / (Math.sqrt(na) * Math.sqrt(nb))) * 100) / 100;\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "a": [
+            1,
+            2,
+            3
+          ],
+          "b": [
+            1,
+            2,
+            3
+          ]
+        },
+        1.0,
+        false
+      ],
+      [
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            0,
+            1
+          ]
+        },
+        0.0,
+        false
+      ],
+      [
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            1,
+            2
+          ]
+        },
+        0.0,
+        true
+      ],
+      [
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            1,
+            0
+          ]
+        },
+        0.71,
+        true
+      ],
+      [
+        {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            6,
+            8
+          ]
+        },
+        1.0,
+        true
+      ],
+      [
+        {
+          "a": [
+            1,
+            -1
+          ],
+          "b": [
+            -1,
+            1
+          ]
+        },
+        -1.0,
+        true
+      ]
+    ]
+  },
+  {
+    "title": "Flatten Nested JSON Keys",
+    "difficulty": "medium",
+    "skill": "React",
+    "function_name": "solve",
+    "statement": "Flatten a nested dictionary `obj` into dot-separated keys sorted alphabetically.",
+    "constraints": "Values may be nested dicts or primitives.",
+    "examples": [
+      {
+        "input": "{\"obj\": {\"a\": {\"b\": 1}, \"c\": 2}}",
+        "output": "{\"a.b\":1,\"c\":2}"
+      }
+    ],
+    "starter_code": {
+      "python": "def solve(data):\n    out = {}\n    def walk(prefix, node):\n        for k, v in node.items():\n            key = f'{prefix}.{k}' if prefix else k\n            if isinstance(v, dict):\n                walk(key, v)\n            else:\n                out[key] = v\n    walk('', data['obj'])\n    return dict(sorted(out.items()))\n",
+      "javascript": "function solve(data) {\n  const out = {};\n  function walk(prefix, node) {\n    for (const [k, v] of Object.entries(node)) {\n      const key = prefix ? `${prefix}.${k}` : k;\n      if (v && typeof v === 'object' && !Array.isArray(v)) walk(key, v);\n      else out[key] = v;\n    }\n  }\n  walk('', data.obj);\n  return Object.fromEntries(Object.keys(out).sort().map(k => [k, out[k]]));\n}\n"
+    },
+    "test_cases": [
+      [
+        {
+          "obj": {
+            "a": {
+              "b": 1
+            },
+            "c": 2
+          }
+        },
+        {
+          "a.b": 1,
+          "c": 2
+        },
+        false
+      ],
+      [
+        {
+          "obj": {
+            "user": {
+              "name": "Aarav"
+            }
+          }
+        },
+        {
+          "user.name": "Aarav"
+        },
+        false
+      ],
+      [
+        {
+          "obj": {}
+        },
+        {},
+        true
+      ],
+      [
+        {
+          "obj": {
+            "x": {
+              "y": {
+                "z": 3
+              }
+            }
+          }
+        },
+        {
+          "x.y.z": 3
+        },
+        true
+      ],
+      [
+        {
+          "obj": {
+            "b": 2,
+            "a": 1
+          }
+        },
+        {
+          "a": 1,
+          "b": 2
+        },
+        true
+      ],
+      [
+        {
+          "obj": {
+            "k": {
+              "a": true,
+              "b": false
+            }
+          }
+        },
+        {
+          "k.a": true,
+          "k.b": false
+        },
+        true
+      ]
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "mr-career-2.0",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "python3 server/app.py",
+    "build": "npm --prefix client run build",
+    "seed": "python3 server/scripts/init_and_seed.py",
+    "seed:supabase": "python3 server/scripts/seed_db.py",
+    "test": "pytest server/tests -q"
+  }
+}

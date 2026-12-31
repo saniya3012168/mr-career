@@ -1,0 +1,1302 @@
+[
+  {
+    "skill": "Python",
+    "question": "What is the time complexity of looking up a key in a Python dict on average?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_index": 0,
+    "explanation": "Python dicts use hash tables giving amortized O(1) lookup.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Python",
+    "question": "Which keyword creates a generator function in Python?",
+    "options": [
+      "return",
+      "yield",
+      "async",
+      "gen"
+    ],
+    "correct_index": 1,
+    "explanation": "`yield` pauses execution and produces a lazy iterator.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Python",
+    "question": "What is the output of `[x*2 for x in range(3)]`?",
+    "options": [
+      "[0, 2, 4]",
+      "[2, 4, 6]",
+      "[0, 1, 2]",
+      "(0, 2, 4)"
+    ],
+    "correct_index": 0,
+    "explanation": "range(3) gives 0, 1, 2 so doubling produces [0, 2, 4].",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Python",
+    "question": "Which data structure is immutable in Python?",
+    "options": [
+      "list",
+      "dict",
+      "set",
+      "tuple"
+    ],
+    "correct_index": 3,
+    "explanation": "Tuples cannot be modified after creation.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Python",
+    "question": "What does the `@staticmethod` decorator do?",
+    "options": [
+      "Binds self automatically",
+      "Passes cls as first arg",
+      "Defines a method with no implicit self/cls",
+      "Caches return value"
+    ],
+    "correct_index": 2,
+    "explanation": "Static methods behave like plain functions namespaced inside a class.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Python",
+    "question": "Which library is standard for unit testing in Python?",
+    "options": [
+      "unittest",
+      "numpy",
+      "flask",
+      "pip"
+    ],
+    "correct_index": 0,
+    "explanation": "`unittest` ships in the Python standard library.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Python",
+    "question": "How do you safely handle a missing dict key with a default?",
+    "options": [
+      "d[key]",
+      "d.get(key, default)",
+      "d.find(key)",
+      "d.pop(key)"
+    ],
+    "correct_index": 1,
+    "explanation": "`dict.get()` returns the default instead of raising KeyError.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Python",
+    "question": "What does Python's GIL affect most?",
+    "options": [
+      "Disk I/O",
+      "CPU-bound multi-threading",
+      "JSON parsing",
+      "Network sockets"
+    ],
+    "correct_index": 1,
+    "explanation": "The Global Interpreter Lock allows only one thread to execute Python bytecode at once.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Python",
+    "question": "What is the purpose of a `with` statement?",
+    "options": [
+      "Looping faster",
+      "Automatic resource cleanup via context managers",
+      "Creating virtual envs",
+      "Defining types"
+    ],
+    "correct_index": 1,
+    "explanation": "Context managers guarantee `__exit__` runs even if exceptions occur.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Python",
+    "question": "Which operator checks object identity (same memory reference)?",
+    "options": [
+      "==",
+      "===",
+      "is",
+      "in"
+    ],
+    "correct_index": 2,
+    "explanation": "`is` compares identity while `==` compares value equality.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which keyword declares a block-scoped variable that cannot be reassigned?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "static"
+    ],
+    "correct_index": 2,
+    "explanation": "`const` creates a block-scoped read-only binding.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "What does `Array.prototype.map()` return?",
+    "options": [
+      "Undefined",
+      "Mutated original array",
+      "A new array of transformed elements",
+      "A single accumulated value"
+    ],
+    "correct_index": 2,
+    "explanation": "`map` never mutates the original array and returns a new array of the same length.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which event loop queue runs first after the current call stack clears?",
+    "options": [
+      "setTimeout callbacks",
+      "Microtasks (Promises)",
+      "setInterval callbacks",
+      "DOM paint"
+    ],
+    "correct_index": 1,
+    "explanation": "Promise microtasks drain completely before the next macrotask.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "What is the value of `typeof null` in JavaScript?",
+    "options": [
+      "'null'",
+      "'undefined'",
+      "'object'",
+      "'boolean'"
+    ],
+    "correct_index": 2,
+    "explanation": "A historic JavaScript quirk makes `typeof null === 'object'`.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which method converts a JSON string into a JS object?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "Object.toJSON()",
+      "JSON.decode()"
+    ],
+    "correct_index": 1,
+    "explanation": "`JSON.parse` parses JSON text into values.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "What does `===` compare?",
+    "options": [
+      "Value only",
+      "Type only",
+      "Both value and type without coercion",
+      "Memory address"
+    ],
+    "correct_index": 2,
+    "explanation": "Strict equality avoids implicit type coercion.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "What is a closure?",
+    "options": [
+      "A syntax error",
+      "A function remembering its lexical scope even when invoked outside it",
+      "Closing a WebSocket",
+      "A private class"
+    ],
+    "correct_index": 1,
+    "explanation": "Closures retain access to outer function variables.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which Promise combinator rejects as soon as ANY promise rejects?",
+    "options": [
+      "Promise.allSettled",
+      "Promise.any",
+      "Promise.all",
+      "Promise.resolve"
+    ],
+    "correct_index": 2,
+    "explanation": "`Promise.all` fails fast on the first rejection.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "How do you stop event bubbling?",
+    "options": [
+      "e.preventDefault()",
+      "e.stopPropagation()",
+      "return false",
+      "e.cancel()"
+    ],
+    "correct_index": 1,
+    "explanation": "`stopPropagation()` prevents the event from bubbling up ancestor nodes.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which syntax cleanly copies properties into a new object?",
+    "options": [
+      "Object.copy(a)",
+      "{ ...a }",
+      "a.clone()",
+      "copy(a)"
+    ],
+    "correct_index": 1,
+    "explanation": "Object spread `{ ...a }` performs a shallow clone.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which SQL clause filters rows AFTER `GROUP BY` aggregation?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "correct_index": 1,
+    "explanation": "`HAVING` filters grouped rows whereas `WHERE` filters raw rows before grouping.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "SQL",
+    "question": "What does a `LEFT JOIN` return?",
+    "options": [
+      "Only matching rows",
+      "All rows from left table plus matched right rows (NULL if none)",
+      "All rows from both tables",
+      "Only unmatched rows"
+    ],
+    "correct_index": 1,
+    "explanation": "Unmatched left rows are preserved with NULLs for right columns.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which constraint guarantees uniqueness and disallows NULL?",
+    "options": [
+      "UNIQUE",
+      "INDEX",
+      "PRIMARY KEY",
+      "CHECK"
+    ],
+    "correct_index": 2,
+    "explanation": "A PRIMARY KEY is both UNIQUE and NOT NULL.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "SQL",
+    "question": "What index type is default in PostgreSQL?",
+    "options": [
+      "Hash",
+      "GIN",
+      "B-tree",
+      "BRIN"
+    ],
+    "correct_index": 2,
+    "explanation": "B-tree handles equality and range queries efficiently.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which function assigns ranks with gaps on ties?",
+    "options": [
+      "ROW_NUMBER()",
+      "RANK()",
+      "DENSE_RANK()",
+      "NTILE()"
+    ],
+    "correct_index": 1,
+    "explanation": "`RANK()` skips numbers after ties (e.g., 1, 1, 3).",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "SQL",
+    "question": "What does ACID stand for in relational databases?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Cache, Index, Data",
+      "Async, Concurrent, Immutable, Distributed",
+      "Atomic, Columnar, Indexed, Durable"
+    ],
+    "correct_index": 0,
+    "explanation": "ACID defines reliable transaction guarantees.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "SQL",
+    "question": "How do you prevent SQL injection?",
+    "options": [
+      "String concatenation",
+      "Parameterized queries / prepared statements",
+      "Client-side validation only",
+      "Using SELECT *"
+    ],
+    "correct_index": 1,
+    "explanation": "Parameterized queries keep SQL structure separate from user data.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which clause removes duplicate rows from a result set?",
+    "options": [
+      "UNIQUE",
+      "FILTER",
+      "DISTINCT",
+      "GROUP"
+    ],
+    "correct_index": 2,
+    "explanation": "`SELECT DISTINCT` deduplicates output rows.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "SQL",
+    "question": "What does `COALESCE(a, b, 0)` return?",
+    "options": [
+      "Sum of values",
+      "First non-NULL expression",
+      "Maximum value",
+      "Boolean check"
+    ],
+    "correct_index": 1,
+    "explanation": "`COALESCE` picks the first argument that is not NULL.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "SQL",
+    "question": "What is normalization primarily used for?",
+    "options": [
+      "Duplicating data for backups",
+      "Reducing redundancy and update anomalies",
+      "Speeding up full table scans",
+      "Encrypting passwords"
+    ],
+    "correct_index": 1,
+    "explanation": "Normal forms eliminate duplicate facts and anomalies.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "React",
+    "question": "Which hook manages local component state in React?",
+    "options": [
+      "useEffect",
+      "useState",
+      "useRef",
+      "useMemo"
+    ],
+    "correct_index": 1,
+    "explanation": "`useState` stores reactive component state.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "React",
+    "question": "When does `useEffect(fn, [])` run?",
+    "options": [
+      "Every render",
+      "Only once after initial mount",
+      "Before render",
+      "Only on unmount"
+    ],
+    "correct_index": 1,
+    "explanation": "An empty dependency array runs the effect once on mount.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "React",
+    "question": "Why must list items have a stable `key` prop?",
+    "options": [
+      "For CSS styling",
+      "So React's reconciliation tracks identity accurately",
+      "For SEO tags",
+      "To enable hooks"
+    ],
+    "correct_index": 1,
+    "explanation": "Stable keys avoid unnecessary DOM re-creation and state bugs.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "React",
+    "question": "Which hook persists a mutable value across renders WITHOUT triggering re-render?",
+    "options": [
+      "useState",
+      "useRef",
+      "useCallback",
+      "useContext"
+    ],
+    "correct_index": 1,
+    "explanation": "`useRef().current` mutates silently without scheduling a render.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "React",
+    "question": "What is prop drilling?",
+    "options": [
+      "Optimizing renders",
+      "Passing props through multiple intermediate components",
+      "Using refs across portals",
+      "Validating prop types"
+    ],
+    "correct_index": 1,
+    "explanation": "Context or state stores avoid excessive prop drilling.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "React",
+    "question": "How do you optimize an expensive derived computation?",
+    "options": [
+      "useMemo",
+      "useEffect",
+      "useLayoutEffect",
+      "React.StrictMode"
+    ],
+    "correct_index": 0,
+    "explanation": "`useMemo` memoizes a value between renders until deps change.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "React",
+    "question": "What is a controlled input?",
+    "options": [
+      "An input managed by DOM refs",
+      "An input whose value is driven by React state + onChange",
+      "A read-only input",
+      "An HTML5 validated input"
+    ],
+    "correct_index": 1,
+    "explanation": "React state becomes the single source of truth for controlled inputs.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "React",
+    "question": "Which router component renders matching child routes in React Router v6?",
+    "options": [
+      "Switch",
+      "Routes",
+      "Redirect",
+      "OutletView"
+    ],
+    "correct_index": 1,
+    "explanation": "React Router v6 replaced `Switch` with `Routes`.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "React",
+    "question": "What does lifting state up achieve?",
+    "options": [
+      "Faster bundle builds",
+      "Sharing state between sibling components via common parent",
+      "Deleting unused hooks",
+      "Server rendering"
+    ],
+    "correct_index": 1,
+    "explanation": "Lifting state keeps siblings synchronized.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "React",
+    "question": "Which hook should you use to share global theme or auth state?",
+    "options": [
+      "useContext",
+      "useId",
+      "useReducer only",
+      "useDebugValue"
+    ],
+    "correct_index": 0,
+    "explanation": "`useContext` consumes values provided higher in the tree.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Docker",
+    "question": "What is the difference between a Docker image and a container?",
+    "options": [
+      "Same thing",
+      "Image is an immutable blueprint; container is a running instance",
+      "Container is stored on disk forever",
+      "Image is a VM"
+    ],
+    "correct_index": 1,
+    "explanation": "Multiple containers can run from the same image.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Docker",
+    "question": "Which file defines instructions to build a Docker image?",
+    "options": [
+      "docker.yaml",
+      "Dockerfile",
+      "container.json",
+      "compose.ini"
+    ],
+    "correct_index": 1,
+    "explanation": "Docker builds images layer by layer from a Dockerfile.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Docker",
+    "question": "What flag maps host port 8000 to container port 8000?",
+    "options": [
+      "-v 8000:8000",
+      "-p 8000:8000",
+      "-e 8000:8000",
+      "-n 8000"
+    ],
+    "correct_index": 1,
+    "explanation": "`-p host:container` publishes a container port.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Docker",
+    "question": "Why use multi-stage Docker builds?",
+    "options": [
+      "To run two databases",
+      "To keep the final image small and exclude build tools",
+      "To disable caching",
+      "To auto-scale"
+    ],
+    "correct_index": 1,
+    "explanation": "Multi-stage builds copy only runtime artifacts into a slim final image.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Docker",
+    "question": "Which command lists all running containers?",
+    "options": [
+      "docker images",
+      "docker ps",
+      "docker run -l",
+      "docker build"
+    ],
+    "correct_index": 1,
+    "explanation": "`docker ps` shows active containers; add `-a` for all.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Docker",
+    "question": "Where should persistent database data live in Docker?",
+    "options": [
+      "Inside the container layer",
+      "Docker Volumes / bind mounts",
+      "Inside ENV vars",
+      "In Dockerfile CMD"
+    ],
+    "correct_index": 1,
+    "explanation": "Volumes survive container deletion and restarts.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Docker",
+    "question": "What file orchestrates multiple containers together locally?",
+    "options": [
+      "docker-compose.yml",
+      "package.json",
+      "k8s.txt",
+      "Dockerfile.multi"
+    ],
+    "correct_index": 0,
+    "explanation": "Compose defines multi-service apps, networks, and volumes.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Docker",
+    "question": "Which instruction sets the default command executed on container start?",
+    "options": [
+      "RUN",
+      "COPY",
+      "CMD",
+      "FROM"
+    ],
+    "correct_index": 2,
+    "explanation": "`RUN` executes at build time; `CMD` runs at container startup.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Docker",
+    "question": "What does `.dockerignore` do?",
+    "options": [
+      "Skips broken tests",
+      "Excludes files from the build context for speed & security",
+      "Hides logs",
+      "Stops containers"
+    ],
+    "correct_index": 1,
+    "explanation": "It prevents sending `node_modules` or `.env` into the Docker daemon.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Docker",
+    "question": "Which user should production containers ideally run as?",
+    "options": [
+      "root",
+      "Non-root dedicated user",
+      "admin",
+      "nobody with sudo"
+    ],
+    "correct_index": 1,
+    "explanation": "Running non-root reduces blast radius if compromised.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "DSA",
+    "question": "What is the worst-case time complexity of binary search?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_index": 1,
+    "explanation": "Binary search halves the search space each iteration.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "DSA",
+    "question": "Which data structure uses LIFO (Last In, First Out)?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Heap",
+      "Graph"
+    ],
+    "correct_index": 1,
+    "explanation": "Stacks push and pop from the top.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "DSA",
+    "question": "Which traversal of a Binary Search Tree yields sorted order?",
+    "options": [
+      "Preorder",
+      "Postorder",
+      "Inorder",
+      "Level-order"
+    ],
+    "correct_index": 2,
+    "explanation": "Inorder (Left, Root, Right) visits BST nodes in ascending order.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "DSA",
+    "question": "What is the average time complexity of QuickSort?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correct_index": 1,
+    "explanation": "Balanced partitions give O(n log n) average runtime.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "DSA",
+    "question": "Which algorithm finds shortest paths in an unweighted graph?",
+    "options": [
+      "DFS",
+      "BFS",
+      "Kruskal",
+      "Topological Sort"
+    ],
+    "correct_index": 1,
+    "explanation": "BFS explores nodes level by level, guaranteeing minimum edge distance.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "DSA",
+    "question": "What data structure powers a priority queue efficiently?",
+    "options": [
+      "Linked list",
+      "Binary Heap",
+      "HashMap",
+      "Stack"
+    ],
+    "correct_index": 1,
+    "explanation": "Heaps offer O(log n) push/pop and O(1) peek.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "DSA",
+    "question": "Two-pointer technique is most useful for:",
+    "options": [
+      "Sorted array pair problems",
+      "Encrypting strings",
+      "Building trees",
+      "Hashing"
+    ],
+    "correct_index": 0,
+    "explanation": "Moving pointers inward solves many pair/subarray problems in O(n).",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "DSA",
+    "question": "What is dynamic programming's core idea?",
+    "options": [
+      "Randomization",
+      "Caching overlapping subproblem solutions",
+      "Always sorting first",
+      "Using recursion only"
+    ],
+    "correct_index": 1,
+    "explanation": "Memoization/tabulation avoids recomputing identical subproblems.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "DSA",
+    "question": "What is the space complexity of DFS on a balanced tree of n nodes?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "correct_index": 1,
+    "explanation": "Call stack depth matches tree height O(log n).",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "DSA",
+    "question": "Which technique detects a cycle in a linked list in O(1) space?",
+    "options": [
+      "HashSet",
+      "Floyd's slow & fast pointers",
+      "Binary search",
+      "Stack"
+    ],
+    "correct_index": 1,
+    "explanation": "Fast moves 2 steps, slow moves 1; they meet if a cycle exists.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "What is overfitting?",
+    "options": [
+      "Model performs poorly on both train and test",
+      "Model memorizes training noise and generalizes poorly",
+      "Too little training time",
+      "High bias"
+    ],
+    "correct_index": 1,
+    "explanation": "Overfitting yields low train error but high validation error.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Which metric is best for severely imbalanced binary classification?",
+    "options": [
+      "Accuracy",
+      "F1-score / PR-AUC",
+      "MSE",
+      "R-squared"
+    ],
+    "correct_index": 1,
+    "explanation": "Accuracy can look high when predicting only the majority class.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "What does L2 (Ridge) regularization do?",
+    "options": [
+      "Drops random rows",
+      "Penalizes squared weight magnitudes to reduce variance",
+      "Converts regression to classification",
+      "Removes labels"
+    ],
+    "correct_index": 1,
+    "explanation": "L2 shrinks large coefficients smoothly toward zero.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Which algorithm is an ensemble of decorrelated decision trees via bagging?",
+    "options": [
+      "Linear Regression",
+      "Random Forest",
+      "K-Means",
+      "KNN"
+    ],
+    "correct_index": 1,
+    "explanation": "Random Forest averages trees trained on bootstrap samples and feature subsets.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "What is k-fold cross-validation used for?",
+    "options": [
+      "Data encryption",
+      "Reliable generalization estimate across splits",
+      "Hyperparameter deletion",
+      "Deploying models"
+    ],
+    "correct_index": 1,
+    "explanation": "Rotating validation folds reduces split luck.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Which technique prevents data leakage during preprocessing?",
+    "options": [
+      "Scaling entire dataset before split",
+      "Fitting scalers/encoders on train fold only",
+      "Using test labels as features",
+      "Shuffling after prediction"
+    ],
+    "correct_index": 1,
+    "explanation": "Test data must remain unseen during fitting.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "What is PCA used for?",
+    "options": [
+      "Classification",
+      "Unsupervised dimensionality reduction",
+      "Tokenization",
+      "Label smoothing"
+    ],
+    "correct_index": 1,
+    "explanation": "PCA projects features onto orthogonal directions of maximum variance.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Precision equals:",
+    "options": [
+      "TP / (TP + FP)",
+      "TP / (TP + FN)",
+      "TN / (TN + FP)",
+      "(TP + TN) / Total"
+    ],
+    "correct_index": 0,
+    "explanation": "Precision measures how many predicted positives are actually positive.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Recall equals:",
+    "options": [
+      "TP / (TP + FP)",
+      "TP / (TP + FN)",
+      "FP / (FP + TN)",
+      "1 - Precision"
+    ],
+    "correct_index": 1,
+    "explanation": "Recall measures how many actual positives were caught.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "Machine Learning",
+    "question": "Gradient descent updates weights in which direction?",
+    "options": [
+      "Direction of gradient",
+      "Opposite to the gradient of the loss",
+      "Random direction",
+      "Constant zero"
+    ],
+    "correct_index": 1,
+    "explanation": "Stepping along the negative gradient minimizes the loss.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "System Design",
+    "question": "What does horizontal scaling mean?",
+    "options": [
+      "Adding more CPU/RAM to one server",
+      "Adding more server instances behind a load balancer",
+      "Compressing databases",
+      "Removing indexes"
+    ],
+    "correct_index": 1,
+    "explanation": "Horizontal scale adds machines to handle growth and improve fault tolerance.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "System Design",
+    "question": "Why put Redis in front of a relational database?",
+    "options": [
+      "Permanent archival storage",
+      "Sub-millisecond caching of hot reads",
+      "Replace TLS",
+      "Run migrations"
+    ],
+    "correct_index": 1,
+    "explanation": "In-memory caching cuts latency and database read load.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "System Design",
+    "question": "What is a Circuit Breaker pattern?",
+    "options": [
+      "Firewall rule",
+      "Stops calling a failing downstream service to prevent cascading failure",
+      "Load balancer algorithm",
+      "Retry forever"
+    ],
+    "correct_index": 1,
+    "explanation": "Failing fast lets overloaded services recover.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "System Design",
+    "question": "What does CDN primarily reduce?",
+    "options": [
+      "Database schema size",
+      "Latency for static/edge content geographically",
+      "Password hash time",
+      "CPU temperature"
+    ],
+    "correct_index": 1,
+    "explanation": "CDNs serve assets from PoPs close to users.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "System Design",
+    "question": "Which consistency trade-off does the CAP theorem state during a network partition?",
+    "options": [
+      "Choose Consistency or Availability",
+      "Choose CPU or Memory",
+      "Choose SQL or REST",
+      "Choose Speed or Encryption"
+    ],
+    "correct_index": 0,
+    "explanation": "When partitioned (P), a distributed system trades off C vs A.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "System Design",
+    "question": "Why use a message queue (e.g., Kafka/RabbitMQ)?",
+    "options": [
+      "Synchronous blocking calls",
+      "Decouple producers/consumers and handle async bursts",
+      "Store passwords",
+      "Serve CSS"
+    ],
+    "correct_index": 1,
+    "explanation": "Queues absorb spikes and enable resilient background work.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "System Design",
+    "question": "What is database sharding?",
+    "options": [
+      "Encrypting columns",
+      "Partitioning rows across multiple database nodes",
+      "Adding a foreign key",
+      "Backing up nightly"
+    ],
+    "correct_index": 1,
+    "explanation": "Sharding splits data horizontally for write/storage scale.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "System Design",
+    "question": "What does idempotency mean for an API endpoint?",
+    "options": [
+      "Fastest response",
+      "Repeating the same request produces the same state/side effect",
+      "Always returns 200",
+      "Requires no auth"
+    ],
+    "correct_index": 1,
+    "explanation": "Idempotent endpoints (like PUT or keyed payments) are safe to retry.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "System Design",
+    "question": "What is rate limiting protecting against?",
+    "options": [
+      "CSS bugs",
+      "Abuse, DDoS, and runaway client costs",
+      "Slow fonts",
+      "Schema drift"
+    ],
+    "correct_index": 1,
+    "explanation": "Rate limits preserve fairness and protect upstream budgets.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "System Design",
+    "question": "Consistent hashing helps when:",
+    "options": [
+      "Sorting strings",
+      "Adding/removing cache nodes with minimal key remapping",
+      "Rendering charts",
+      "Sending emails"
+    ],
+    "correct_index": 1,
+    "explanation": "Only ~1/n keys relocate when nodes change.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which HTTP status code indicates a resource was newly created?",
+    "options": [
+      "200 OK",
+      "201 Created",
+      "204 No Content",
+      "302 Found"
+    ],
+    "correct_index": 1,
+    "explanation": "201 signals successful creation.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which status code indicates the user is NOT authenticated?",
+    "options": [
+      "400",
+      "401 Unauthorized",
+      "403 Forbidden",
+      "404"
+    ],
+    "correct_index": 1,
+    "explanation": "401 means missing/invalid credentials; 403 means authenticated but not allowed.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which status code means authenticated but lacking permission?",
+    "options": [
+      "401",
+      "403 Forbidden",
+      "409",
+      "422"
+    ],
+    "correct_index": 1,
+    "explanation": "403 enforces role/access boundaries.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which HTTP method is used for partial updates?",
+    "options": [
+      "GET",
+      "POST",
+      "PATCH",
+      "DELETE"
+    ],
+    "correct_index": 2,
+    "explanation": "PATCH updates selected fields while PUT replaces the resource.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "What header carries a JWT bearer token?",
+    "options": [
+      "Cookie-Auth",
+      "Authorization: Bearer <token>",
+      "X-Token-Plain",
+      "Content-Type"
+    ],
+    "correct_index": 1,
+    "explanation": "Standard OAuth2/JWT authorization uses the Bearer scheme.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "What does CORS control?",
+    "options": [
+      "SQL permissions",
+      "Cross-origin browser requests allowed by a server",
+      "Compression",
+      "Rate limits"
+    ],
+    "correct_index": 1,
+    "explanation": "Servers specify allowed origins, methods, and headers via CORS headers.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which status code is returned when rate limits are exceeded?",
+    "options": [
+      "408",
+      "429 Too Many Requests",
+      "500",
+      "503"
+    ],
+    "correct_index": 1,
+    "explanation": "429 signals clients to slow down.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "REST APIs are expected to be:",
+    "options": [
+      "Stateful with server RAM sessions",
+      "Stateless per request",
+      "XML-only",
+      "TCP raw sockets"
+    ],
+    "correct_index": 1,
+    "explanation": "Each request carries all context needed to process it.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "What is pagination used for?",
+    "options": [
+      "Shuffling items",
+      "Returning large collections in bounded pages",
+      "Encrypting payloads",
+      "Caching images"
+    ],
+    "correct_index": 1,
+    "explanation": "Limit/offset or cursor pagination keeps responses fast.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "REST APIs",
+    "question": "Which method should NEVER modify server state?",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE"
+    ],
+    "correct_index": 0,
+    "explanation": "GET requests must be safe and cacheable.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What is RAG (Retrieval-Augmented Generation)?",
+    "options": [
+      "Random attention grading",
+      "Retrieving relevant external context into the LLM prompt",
+      "Compressing PNGs",
+      "Fine-tuning only"
+    ],
+    "correct_index": 1,
+    "explanation": "RAG grounds answers in fresh, domain-specific documents.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What does lowering `temperature` to 0.1 achieve?",
+    "options": [
+      "More creative poems",
+      "More deterministic, focused outputs",
+      "Faster GPU clock",
+      "Longer context window"
+    ],
+    "correct_index": 1,
+    "explanation": "Lower temperature concentrates probability mass on top tokens.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What is a token in an LLM?",
+    "options": [
+      "A JWT",
+      "A sub-word chunk processed by the model",
+      "An API key",
+      "A vector index"
+    ],
+    "correct_index": 1,
+    "explanation": "English words typically average ~1.3 tokens.",
+    "difficulty": "easy"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What is a hallucination in LLMs?",
+    "options": [
+      "Slow response",
+      "Confident generation of factually false or fabricated text",
+      "Empty output",
+      "Rate limit"
+    ],
+    "correct_index": 1,
+    "explanation": "Grounding via RAG and rubric checks reduces hallucinations.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "LLMs",
+    "question": "Why enforce structured JSON output?",
+    "options": [
+      "Looks prettier",
+      "Reliable programmatic parsing and validation",
+      "Uses fewer GPUs",
+      "Skips auth"
+    ],
+    "correct_index": 1,
+    "explanation": "JSON schemas prevent broken downstream parsing.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What are embeddings used for?",
+    "options": [
+      "Password hashing",
+      "Mapping text to semantic vectors for similarity search",
+      "Rendering 3D meshes",
+      "Compiling JS"
+    ],
+    "correct_index": 1,
+    "explanation": "Cosine similarity over embeddings retrieves semantically similar passages.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What protects against runaway LLM API bills?",
+    "options": [
+      "Never logging",
+      "Per-user daily caps, max_tokens, and caching",
+      "Disabling auth",
+      "Removing prompts"
+    ],
+    "correct_index": 1,
+    "explanation": "Hard token/rate caps guarantee predictable cost.",
+    "difficulty": "medium"
+  },
+  {
+    "skill": "LLMs",
+    "question": "Prompt injection tries to:",
+    "options": [
+      "Speed up inference",
+      "Override system instructions using untrusted input",
+      "Compress context",
+      "Improve spelling"
+    ],
+    "correct_index": 1,
+    "explanation": "Treat user/external text as untrusted data.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "LLMs",
+    "question": "What is few-shot prompting?",
+    "options": [
+      "Calling 5 models",
+      "Providing a few input/output examples inside the prompt",
+      "Training from scratch",
+      "Deleting context"
+    ],
+    "correct_index": 1,
+    "explanation": "Examples steer formatting and reasoning quality.",
+    "difficulty": "hard"
+  },
+  {
+    "skill": "LLMs",
+    "question": "When should you use plain code instead of an LLM?",
+    "options": [
+      "Open-ended tutoring",
+      "Deterministic scoring, math, and exact rule matching",
+      "Summarizing essays",
+      "Generating follow-ups"
+    ],
+    "correct_index": 1,
+    "explanation": "Deterministic code is reproducible, instant, and free.",
+    "difficulty": "hard"
+  }
+]
