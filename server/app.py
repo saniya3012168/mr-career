@@ -21,7 +21,7 @@ from routes.interview import interview_bp
 from routes.profile import profile_bp
 from routes.quiz import quiz_bp
 from routes.wallet import wallet_bp
-
+from routes.ats import ats_bp
 
 def create_app() -> Flask:
     dist_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "client", "dist"))
@@ -37,7 +37,7 @@ def create_app() -> Flask:
     # Register blueprints
     for bp in [
         auth_bp, profile_bp, career_bp, quiz_bp, coding_bp, interview_bp,
-        advanced_bp, consultants_bp, appointments_bp, wallet_bp, admin_bp,
+        advanced_bp, consultants_bp, appointments_bp, wallet_bp, admin_bp,ats_bp,
     ]:
         app.register_blueprint(bp)
 

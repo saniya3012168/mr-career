@@ -15,6 +15,7 @@ const STUDENT_NAV = [
     items: [
       { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
       { to: '/resume', label: 'Resume & Skills', icon: FileUp },
+      { to: '/ats', label: 'ATS Check', icon: FileUp },
       { to: '/careers', label: 'Career Roles', icon: Compass },
       { to: '/skill-gap', label: 'Skill Gap', icon: Target },
       { to: '/jobs', label: 'Job Matches', icon: Briefcase },

@@ -25,6 +25,7 @@ import LiveSessionRoom from './pages/shared/LiveSessionRoom';
 
 import ConsultantDashboard from './pages/consultant/ConsultantDashboard';
 import AdminDashboard from './pages/admin/AdminDashboard';
+import AtsCheck from './pages/student/AtsCheck';
 
 function ProtectedRoute({ allowedRoles, children }) {
   const { user, loading } = useAuth();
@@ -52,6 +53,7 @@ export default function App() {
               {/* Student */}
               <Route path="/dashboard" element={<ProtectedRoute allowedRoles={['student']}><Dashboard /></ProtectedRoute>} />
               <Route path="/resume" element={<ProtectedRoute allowedRoles={['student']}><ResumeAndSkills /></ProtectedRoute>} />
+              <Route path="/ats" element={<ProtectedRoute allowedRoles={['student']}><AtsCheck /></ProtectedRoute>} />
               <Route path="/careers" element={<ProtectedRoute allowedRoles={['student']}><CareerRoles /></ProtectedRoute>} />
               <Route path="/skill-gap" element={<ProtectedRoute allowedRoles={['student']}><SkillGap /></ProtectedRoute>} />
               <Route path="/jobs" element={<ProtectedRoute allowedRoles={['student']}><JobsPage /></ProtectedRoute>} />
